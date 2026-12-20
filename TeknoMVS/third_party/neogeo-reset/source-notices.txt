@@ -1,0 +1,24 @@
+src/mame/snk/neogeo.cpp
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail,Ernesto Corvi,Andrew Prime,Zsolt Vasvari
+// thanks-to:Fuzz
+
+src/emu/machine.cpp
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles
+
+src/devices/machine/watchdog.cpp
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles
+
+src/devices/machine/74259.cpp
+// license:BSD-3-Clause
+// copyright-holders:AJR
+
+src/devices/machine/gen_latch.cpp
+// license:BSD-3-Clause
+// copyright-holders:Miodrag Milanovic
+
+src/devices/sound/ymopn.cpp
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles

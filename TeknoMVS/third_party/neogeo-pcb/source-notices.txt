@@ -1,0 +1,35 @@
+src/mame/snk/neopcb.cpp
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail,Ernesto Corvi,Andrew Prime,Zsolt Vasvari
+
+src/mame/snk/neogeo.cpp
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail,Ernesto Corvi,Andrew Prime,Zsolt Vasvari
+
+src/mame/snk/neogeo.h
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail,Ernesto Corvi,Andrew Prime,Zsolt Vasvari
+
+src/devices/bus/neogeo/prot_cmc.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_cmc.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_pcm2.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_pcm2.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_pvc.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_pvc.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli

@@ -1,0 +1,415 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameProfile>
+  <GamePath />
+  <GameNameInternal>Michael Jackson's Scramble Training (Sega AS-1)</GameNameInternal>
+  <EmulationProfile>TeknoSS32</EmulationProfile>
+  <GameProfileRevision>13</GameProfileRevision>
+  <EmulatorType>TeknoSS32</EmulatorType>
+  <Is64Bit>true</Is64Bit>
+  <ExecutableName>as1c.zip;as1.zip</ExecutableName>
+  <HasTwoExecutables>false</HasTwoExecutables>
+  <Patreon>true</Patreon>
+  <DevOnly>false</DevOnly>
+  <HasTpoSupport>true</HasTpoSupport>
+  <TestMenuParameter>--test-menu</TestMenuParameter>
+  <GunGame>false</GunGame>
+  <InvertedMouseAxis>false</InvertedMouseAxis>
+  <Use16BitAnalog>false</Use16BitAnalog>
+  <xAxisMin>0</xAxisMin>
+  <xAxisMax>255</xAxisMax>
+  <yAxisMin>0</yAxisMin>
+  <yAxisMax>255</yAxisMax>
+  <ConfigValues>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Outputs</FieldName>
+      <FieldValue>Windows Outputs</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Windows Outputs</string>
+        <string>Network Outputs</string>
+      </FieldOptions>
+      <Hint>Choose how game outputs are sent. Select Network Outputs to configure its settings.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Motion Rumble (%)</FieldName>
+      <FieldValue>60</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>0</FieldMin>
+      <FieldMax>100</FieldMax>
+      <Hint>Cabin motion vibrates the controllers selected below. Zero disables rumble. Online, select a device for your assigned room seat.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Force Feedback Device</FieldName>
+      <FieldValue>off</FieldValue>
+      <FieldType>DynamicDropdown</FieldType>
+      <Hint>Select a controller for seat 1 to feel the cabin motion.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Player 2 Force Feedback Device</FieldName>
+      <FieldValue>off</FieldValue>
+      <FieldType>DynamicDropdown</FieldType>
+      <Hint>Select a controller for seat 2 to feel the cabin motion.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Player 3 Force Feedback Device</FieldName>
+      <FieldValue>off</FieldValue>
+      <FieldType>DynamicDropdown</FieldType>
+      <Hint>Select a controller for seat 3 to feel the cabin motion.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Player 4 Force Feedback Device</FieldName>
+      <FieldValue>off</FieldValue>
+      <FieldType>DynamicDropdown</FieldType>
+      <Hint>Select a controller for seat 4 to feel the cabin motion.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Player 5 Force Feedback Device</FieldName>
+      <FieldValue>off</FieldValue>
+      <FieldType>DynamicDropdown</FieldType>
+      <Hint>Select a controller for seat 5 to feel the cabin motion.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Player 6 Force Feedback Device</FieldName>
+      <FieldValue>off</FieldValue>
+      <FieldType>DynamicDropdown</FieldType>
+      <Hint>Select a controller for seat 6 to feel the cabin motion.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Player 7 Force Feedback Device</FieldName>
+      <FieldValue>off</FieldValue>
+      <FieldType>DynamicDropdown</FieldType>
+      <Hint>Select a controller for seat 7 to feel the cabin motion.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Player 8 Force Feedback Device</FieldName>
+      <FieldValue>off</FieldValue>
+      <FieldType>DynamicDropdown</FieldType>
+      <Hint>Select a controller for seat 8 to feel the cabin motion.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Game Revision</FieldName>
+      <FieldValue>ss32_as1c</FieldValue>
+      <FieldType>DynamicDropdown</FieldType>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Input API</FieldName>
+      <FieldValue>XInput</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>XInput</string>
+        <string>DirectInput</string>
+        <string>RawInput</string>
+        <string>RawInputTrackball</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Window Scale</FieldName>
+      <FieldValue>2</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>1</string>
+        <string>2</string>
+        <string>3</string>
+        <string>4</string>
+        <string>5</string>
+        <string>6</string>
+        <string>7</string>
+        <string>8</string>
+        <string>9</string>
+        <string>10</string>
+        <string>11</string>
+        <string>12</string>
+        <string>13</string>
+        <string>14</string>
+        <string>15</string>
+        <string>16</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Audio</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>1</string>
+        <string>0</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>HideCursor</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Window Mode</FieldName>
+      <FieldValue>Windowed</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Windowed</string>
+        <string>Fullscreen</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Aspect Ratio</FieldName>
+      <FieldValue>Native</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Native</string>
+        <string>4:3</string>
+        <string>16:9</string>
+        <string>Stretch</string>
+      </FieldOptions>
+      <Hint>Native preserves the framebuffer ratio. Fixed ratios follow vertical games and apply to each visible monitor. Stretch fills the window.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>CRT Shader</FieldName>
+      <FieldValue>off</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>off</string>
+        <string>lottes</string>
+        <string>lottes-downsample</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Laserdisc Video</FieldName>
+      <FieldValue>Smooth</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Smooth</string>
+        <string>Full</string>
+        <string>Standard</string>
+      </FieldOptions>
+      <Hint>Full shows the unfiltered disc picture at full resolution. Smooth filters the disc picture while keeping the game overlay sharp. Standard uses 640 x 448. Online play always uses Standard.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Use Bezel</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>PNG overlay: TeknoSS32/bezels/as1c.png, or default.png.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Presentation Filter</FieldName>
+      <FieldValue>nearest</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>nearest</string>
+        <string>linear</string>
+        <string>bicubic</string>
+        <string>lanczos</string>
+        <string>ssaa</string>
+      </FieldOptions>
+      <Hint>Nearest keeps sharp pixel edges. Linear softens them. Bicubic and Lanczos preserve more detail. SSAA averages pixels when scaling down. These picture options affect only the monitor, including during online play.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>FXAA</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Smooth jagged edges on the monitor before scaling.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Sharpening</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>0</FieldMin>
+      <FieldMax>100</FieldMax>
+      <Hint>Increase edge contrast on the monitor. Set to 0 to turn sharpening off.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Bloom</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>0</FieldMin>
+      <FieldMax>100</FieldMax>
+      <Hint>Add a soft glow around bright areas on the monitor. Set to 0 to turn bloom off.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>CD Image Folder</FieldName>
+      <FieldValue />
+      <FieldType>Text</FieldType>
+      <Hint>Place as1.chd in an as1c or as1 folder. Select that folder or its parent. Leave empty if the folder is beside the ROM ZIP.</Hint>
+    </FieldInformation>
+  </ConfigValues>
+  <JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Service mode</ButtonName>
+      <InputMapping>Test</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>PCB test</ButtonName>
+      <InputMapping>ExtensionOne1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Start show (attendant)</ButtonName>
+      <InputMapping>P1ButtonStart</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu previous (offline)</ButtonName>
+      <InputMapping>ExtensionOne2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu next (offline)</ButtonName>
+      <InputMapping>ExtensionOne3</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu select (offline)</ButtonName>
+      <InputMapping>ExtensionOne4</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Special test mode (held at boot)</ButtonName>
+      <InputMapping>ExtensionOne11</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 1 Action (fire)</ButtonName>
+      <InputMapping>P1Button1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 1 Seat belt (toggle)</ButtonName>
+      <InputMapping>P1Button2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 1 Left</ButtonName>
+      <InputMapping>P1ButtonLeft</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 1 Right</ButtonName>
+      <InputMapping>P1ButtonRight</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 2 Action (fire)</ButtonName>
+      <InputMapping>P2Button1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 2 Seat belt (toggle)</ButtonName>
+      <InputMapping>P2Button2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 2 Left</ButtonName>
+      <InputMapping>P2ButtonLeft</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 2 Right</ButtonName>
+      <InputMapping>P2ButtonRight</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 3 Action (fire)</ButtonName>
+      <InputMapping>JvsTwoP1Button1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 3 Seat belt (toggle)</ButtonName>
+      <InputMapping>JvsTwoP1Button2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 3 Left</ButtonName>
+      <InputMapping>JvsTwoP1ButtonLeft</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 3 Right</ButtonName>
+      <InputMapping>JvsTwoP1ButtonRight</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 4 Action (fire)</ButtonName>
+      <InputMapping>JvsTwoP2Button1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 4 Seat belt (toggle)</ButtonName>
+      <InputMapping>JvsTwoP2Button2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 4 Left</ButtonName>
+      <InputMapping>JvsTwoP2ButtonLeft</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 4 Right</ButtonName>
+      <InputMapping>JvsTwoP2ButtonRight</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 5 Action (fire)</ButtonName>
+      <InputMapping>ExtensionOne12</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 5 Seat belt (toggle)</ButtonName>
+      <InputMapping>ExtensionOne13</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 5 Left</ButtonName>
+      <InputMapping>ExtensionOne14</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 5 Right</ButtonName>
+      <InputMapping>ExtensionOne15</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 6 Action (fire)</ButtonName>
+      <InputMapping>ExtensionOne16</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 6 Seat belt (toggle)</ButtonName>
+      <InputMapping>ExtensionOne17</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 6 Left</ButtonName>
+      <InputMapping>ExtensionOne18</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 6 Right</ButtonName>
+      <InputMapping>ExtensionOne21</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 7 Action (fire)</ButtonName>
+      <InputMapping>ExtensionOne22</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 7 Seat belt (toggle)</ButtonName>
+      <InputMapping>ExtensionOne23</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 7 Left</ButtonName>
+      <InputMapping>ExtensionOne24</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 7 Right</ButtonName>
+      <InputMapping>ExtensionOne25</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 8 Action (fire)</ButtonName>
+      <InputMapping>ExtensionOne26</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 8 Seat belt (toggle)</ButtonName>
+      <InputMapping>ExtensionOne27</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 8 Left</ButtonName>
+      <InputMapping>ExtensionOne28</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Player 8 Right</ButtonName>
+      <InputMapping>ExtensionTwo1</InputMapping>
+    </JoystickButtons>
+  </JoystickButtons>
+</GameProfile>

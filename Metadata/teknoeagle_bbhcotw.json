@@ -1,0 +1,14 @@
+{
+  "game_name": "Big Buck Hunter Call of the Wild",
+  "game_genre": "Shooter",
+  "icon_name": "teknoeagle_bbhcotw.png",
+  "platform": "Incredible Technologies Eagle",
+  "release_year": "2006",
+  "nvidia": "OK",
+  "nvidia_issues": null,
+  "amd": "OK",
+  "amd_issues": null,
+  "intel": "OK",
+  "intel_issues": null,
+  "general_issues": "User-supplied CHD (bbhcotw_v3.02.05_cf.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+}

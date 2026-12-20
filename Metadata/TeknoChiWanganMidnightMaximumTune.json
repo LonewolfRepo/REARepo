@@ -1,0 +1,15 @@
+{
+  "game_name": "Wangan Midnight Maximum Tune (Export)",
+  "game_genre": "Racing",
+  "icon_name": "WMMT1.png",
+  "platform": "SEGA Chihiro",
+  "release_year": "2004",
+  "nvidia": "NO_INFO",
+  "nvidia_issues": null,
+  "amd": "OK",
+  "amd_issues": null,
+  "intel": "NO_INFO",
+  "intel_issues": null,
+  "general_issues": "Card In/Out inserts or takes the card.",
+  "wheel_rotation": "270"
+}

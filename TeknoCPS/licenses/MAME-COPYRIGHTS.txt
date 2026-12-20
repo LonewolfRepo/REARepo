@@ -1,0 +1,32 @@
+third_party/mame/src/devices/sound/okiadpcm.cpp: Copyright Andrew Gardner,Aaron Giles
+third_party/mame/src/devices/sound/okiadpcm.h: Copyright Andrew Gardner,Aaron Giles
+third_party/mame/src/devices/sound/okim6295.cpp: Copyright Mirko Buffoni,Aaron Giles
+third_party/mame/src/mame/capcom/cps1.cpp: Copyright Paul Leaman
+third_party/mame/src/mame/capcom/cps1.h: Copyright Paul Leaman
+third_party/mame/src/mame/capcom/cps1_v.cpp: Copyright Paul Leaman
+third_party/mame/src/mame/capcom/cps1bl_5205.cpp: Copyright David Haywood
+third_party/mame/src/mame/capcom/cps1bl_pic.cpp: Copyright David Haywood
+third_party/mame/src/mame/capcom/cps2.cpp: Copyright Paul Leaman, Andreas Naive, Nicola Salmoria
+third_party/mame/src/mame/capcom/cps2crypt.cpp: Copyright Paul Leaman, Andreas Naive, Nicola Salmoria,Charles MacDonald
+third_party/mame/src/mame/capcom/cps2crypt.h: Copyright Paul Leaman, Andreas Naive, Nicola Salmoria,Charles MacDonald
+third_party/mame/src/mame/capcom/cps3.cpp: Copyright David Haywood, Andreas Naive, Tomasz Slanina, ElSemi
+third_party/mame/src/mame/capcom/cps3.h: Copyright David Haywood, Andreas Naive, Tomasz Slanina, ElSemi
+third_party/mame/src/mame/capcom/cps3_a.cpp: Copyright Philip Bennett
+third_party/mame/src/mame/capcom/cps3_a.h: Copyright Philip Bennett
+third_party/mame/src/mame/capcom/kabuki.cpp: Copyright Nicola Salmoria
+third_party/mame0264/qsoundhle.cpp: Copyright superctr, Valley Bell
+third_party/mame0264/qsoundhle.h: Copyright superctr, Valley Bell
+
+These files are BSD-3-Clause. Full terms: MAME-BSD.txt.
+
+cps2comm.cpp / cps2comm.h: Copyright Vas Crabb (BSD-3-Clause).
+Standalone adaptation in src/devices/cabinet_link.cpp.
+
+wd33c9x.cpp / wd33c9x.h: Copyright Tyson Smith (BSD-3-Clause).
+intelfsh.cpp / intelfsh.h: Copyright Aaron Giles (BSD-3-Clause).
+fcrash.cpp / fcrash.h: Copyright David Haywood (BSD-3-Clause).
+upd4701.cpp / upd4701.h: Copyright smf, AJR (BSD-3-Clause).
+msm5205.cpp / msm5205.h: Copyright Aaron Giles (BSD-3-Clause).
+third_party/mame/src/lib/util/cdrom.cpp/.h: Aaron Giles, R. Belmont (BSD-3-Clause)
+third_party/mame/src/devices/machine/timekpr.cpp/.h: Aaron Giles, smf (BSD-3-Clause)
+third_party/mame/src/devices/cpu/pic16c5x/pic16c5x.cpp/.h: Tony La Porta (BSD-3-Clause)

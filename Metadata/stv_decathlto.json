@@ -1,0 +1,8 @@
+{
+  "game_name": "Decathlete (JUET 960424 V1.000)",
+  "game_genre": "Arcade",
+  "icon_name": "",
+  "platform": "Sega ST-V (Titan)",
+  "release_year": "1996",
+  "general_issues": "Select decathlto.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. If ROM files are missing, also add decathlt.zip to the same folder."
+}

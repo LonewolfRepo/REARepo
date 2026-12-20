@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "notices": [
+    {
+      "source": "licenses/ASMJIT.txt",
+      "package": "licenses/ASMJIT.txt",
+      "sha256": "4cdf0c8f4ab8d54a8f8eff9052da14a95f5badddc00c2cfd6b9d8a87eb87d71b"
+    },
+    {
+      "source": "licenses/BSD-3-Clause.txt",
+      "package": "licenses/BSD-3-Clause.txt",
+      "sha256": "65f0eb813346012037718ac6d95f2b2c41344cfca5edcee5718d648eb4dd6eda"
+    },
+    {
+      "source": "licenses/DXC-LICENSE.txt",
+      "package": "licenses/DXC-LICENSE.txt",
+      "sha256": "27a49e35d1da96eba18fba54bc882667ff0ff8c0254f16f2b6e165d605ba7df8",
+      "upstream": "https://raw.githubusercontent.com/microsoft/DirectXShaderCompiler/06381f2d7/LICENSE.TXT"
+    },
+    {
+      "source": "licenses/DXC-LLVM.txt",
+      "package": "licenses/DXC-LLVM.txt",
+      "sha256": "729615317e28dd03907e46f0fc3b5e88f7853cee61d1a1471d2749335516b46f"
+    },
+    {
+      "source": "licenses/DXC-MIT.txt",
+      "package": "licenses/DXC-MIT.txt",
+      "sha256": "903df5512f7d02609fed0c780a9b704f5a3eeb6e4d84ebe42a29845c81899a3c"
+    },
+    {
+      "source": "licenses/DXC-ThirdPartyNotices.txt",
+      "package": "licenses/DXC-ThirdPartyNotices.txt",
+      "sha256": "19512a5d0a015ef16d167272c164da49a604614a786206212a80ad486ed0be6d",
+      "upstream": "https://raw.githubusercontent.com/microsoft/DirectXShaderCompiler/06381f2d7/ThirdPartyNotices.txt"
+    },
+    {
+      "source": "licenses/enet.txt",
+      "package": "licenses/enet.txt",
+      "sha256": "3c326d1182a09bdd48101b7eab2bf2312c76286e756b46cd24844359d7dfecf3"
+    },
+    {
+      "source": "licenses/FLAC-Xiph.txt",
+      "package": "licenses/FLAC-Xiph.txt",
+      "sha256": "0e672f47386fe1552ae164d518c780c01cab191dbf3e842b8d1d074f08cb7087"
+    },
+    {
+      "source": "licenses/lz4.txt",
+      "package": "licenses/lz4.txt",
+      "sha256": "e1450c7fad9e5735effa8f3743e40e0f156e1f14dbb9c22730694efbba833031"
+    },
+    {
+      "source": "licenses/SDL3.txt",
+      "package": "licenses/SDL3.txt",
+      "sha256": "1c040b8271b37e5076359f8fd54240e371114112924d2df81ef87c7d6a1dfdfd",
+      "upstream": "https://raw.githubusercontent.com/libsdl-org/SDL/release-3.4.10/LICENSE.txt"
+    },
+    {
+      "source": "licenses/SPIRV-Headers.txt",
+      "package": "licenses/SPIRV-Headers.txt",
+      "sha256": "ff04ae7e6a468587fe59434fee2e67c0e2a749b592c794b764ff80f30b94a084",
+      "upstream": "https://raw.githubusercontent.com/KhronosGroup/SPIRV-Headers/aa6cef192b8e693916eb713e7a9ccadf06062ceb/LICENSE"
+    },
+    {
+      "source": "licenses/SPIRV-Tools.txt",
+      "package": "licenses/SPIRV-Tools.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "upstream": "https://raw.githubusercontent.com/KhronosGroup/SPIRV-Tools/a62abcb402009b9ca5975e6167c09f237f630e0e/LICENSE"
+    },
+    {
+      "source": "licenses/ZLIB.txt",
+      "package": "licenses/ZLIB.txt",
+      "sha256": "439c75ab12b340c5362b9d4b08ff05ec3a4d0eb7667a6fff49a9b16d8795c78e"
+    },
+    {
+      "source": "third_party/openxr/licenses/COPYING.adoc",
+      "package": "licenses/openxr/COPYING.adoc",
+      "sha256": "1b0ff1cfeadae317a54457e4407ea1ae026ab71555caf9a20294c492f2514273"
+    },
+    {
+      "source": "third_party/openxr/licenses/JsonCpp-LICENSE.txt",
+      "package": "licenses/openxr/JsonCpp-LICENSE.txt",
+      "sha256": "cec0db5f6d7ed6b3a72647bd50aed02e13c3377fd44382b96dc2915534c042ad",
+      "upstream": "https://raw.githubusercontent.com/KhronosGroup/OpenXR-SDK/release-1.1.62/src/external/jsoncpp/LICENSE"
+    },
+    {
+      "source": "third_party/openxr/licenses/LICENSE",
+      "package": "licenses/openxr/LICENSE",
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    }
+  ],
+  "binaries": [
+    {
+      "package": "openxr_loader.dll",
+      "sha256": "c03b44a09072dc276aabe5b390f642054fac83b38c1c575fcfce56f0efc37ea4",
+      "version": "OpenXR.Loader 1.1.62"
+    },
+    {
+      "package": "SDL3.dll",
+      "sha256": "35bb61b44f798303976d47ddb88419d81374006f86487e2c336d7ebba1d16d5c",
+      "version": "SDL 3.4.10 with local G923 initialization and infinite-duration changes (cmake/SDL3LogitechFFB.cmake, cmake/SDL3HapticDuration.cmake); rebuilds must refresh this hash; verified local BuilderBill rebuild (see SDL3-build-provenance.json)"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameProfile>
+  <GamePath />
+  <GameNameInternal>Mahjong Kyou Jidai (Japan)</GameNameInternal>
+  <EmulationProfile>TeknosArcade</EmulationProfile>
+  <GameProfileRevision>4</GameProfileRevision>
+  <ArcadePackage>TeknoMJKidai</ArcadePackage>
+  <ArcadeRomSet>mjkjidai</ArcadeRomSet>
+  <ArcadeCabinetKeys>71,72,73,74,65,66,67,68,69,70,13,32,75,76,77,78,81,82,83,84,85,49,9,50,51,52,53,54,55,56,57,48,112,113,114,115,116,117,118,119,120,0,0,0,0,0,0,0,122,121,8</ArcadeCabinetKeys>
+  <EmulatorType>TeknosArcade</EmulatorType>
+  <Is64Bit>true</Is64Bit>
+  <ExecutableName>mjkjidai.zip</ExecutableName>
+  <HasTwoExecutables>false</HasTwoExecutables>
+  <HasSeparateTestMode>false</HasSeparateTestMode>
+  <Patreon>false</Patreon>
+  <DevOnly>false</DevOnly>
+  <HasTpoSupport>true</HasTpoSupport>
+  <GunGame>false</GunGame>
+  <ConfigValues>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Input API</FieldName>
+      <FieldValue>XInput</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>XInput</string>
+        <string>DirectInput</string>
+        <string>RawInput</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>HideCursor</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>DisplayMode</FieldName>
+      <FieldValue>Fullscreen</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Windowed</string>
+        <string>Fullscreen</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Use Bezel</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Place mjkjidai.png or default.png in the TeknoMJKidai/bezels folder. Use a transparent opening for the game screen.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Arcade DIP Switches</CategoryName>
+      <FieldName>Coin Pricing</FieldName>
+      <FieldValue>1 coin for 1 credit</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>1 coin for 1 credit</string>
+        <string>2 coins for 1 credit</string>
+        <string>1 coin for 2 credits</string>
+        <string>1 coin for 3 credits</string>
+      </FieldOptions>
+      <Hint>Choose how many credits the cabinet gives for each coin.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Arcade DIP Switches</CategoryName>
+      <FieldName>Flip Screen</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Rotate the game display 180 degrees for an inverted monitor.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Arcade DIP Switches</CategoryName>
+      <FieldName>Test Mode</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Start the cabinet in test mode. Turn this off to play.</Hint>
+    </FieldInformation>
+  </ConfigValues>
+  <JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 G</ButtonName>
+      <InputMapping>P1ButtonUp</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 H</ButtonName>
+      <InputMapping>P1ButtonDown</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 I</ButtonName>
+      <InputMapping>P1ButtonLeft</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 J</ButtonName>
+      <InputMapping>P1ButtonRight</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 A</ButtonName>
+      <InputMapping>P1Button1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 B</ButtonName>
+      <InputMapping>P1Button2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 C</ButtonName>
+      <InputMapping>P1Button3</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 D</ButtonName>
+      <InputMapping>P1Button4</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 E</ButtonName>
+      <InputMapping>P1Button5</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 F</ButtonName>
+      <InputMapping>P1Button6</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Start</ButtonName>
+      <InputMapping>P1ButtonStart</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Coin</ButtonName>
+      <InputMapping>Coin1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 K</ButtonName>
+      <InputMapping>P2ButtonUp</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 L</ButtonName>
+      <InputMapping>P2ButtonDown</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 M</ButtonName>
+      <InputMapping>P2ButtonLeft</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 N</ButtonName>
+      <InputMapping>P2ButtonRight</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Kan</ButtonName>
+      <InputMapping>P2Button1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Reach</ButtonName>
+      <InputMapping>P2Button2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Chi</ButtonName>
+      <InputMapping>P2Button3</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Ron</ButtonName>
+      <InputMapping>P2Button4</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Pon</ButtonName>
+      <InputMapping>P2Button5</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 A</ButtonName>
+      <InputMapping>P2Button6</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Start</ButtonName>
+      <InputMapping>P2ButtonStart</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 B</ButtonName>
+      <InputMapping>Coin2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 C</ButtonName>
+      <InputMapping>JvsTwoP1ButtonUp</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 D</ButtonName>
+      <InputMapping>JvsTwoP1ButtonDown</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 E</ButtonName>
+      <InputMapping>JvsTwoP1ButtonLeft</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 F</ButtonName>
+      <InputMapping>JvsTwoP1ButtonRight</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 G</ButtonName>
+      <InputMapping>JvsTwoP1Button1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 H</ButtonName>
+      <InputMapping>JvsTwoP1Button2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 I</ButtonName>
+      <InputMapping>JvsTwoP1Button3</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 J</ButtonName>
+      <InputMapping>JvsTwoP1Button4</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 K</ButtonName>
+      <InputMapping>JvsTwoP1Button5</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 L</ButtonName>
+      <InputMapping>JvsTwoP1Button6</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 M</ButtonName>
+      <InputMapping>JvsTwoP1ButtonStart</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 N</ButtonName>
+      <InputMapping>JvsTwoCoin1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Kan</ButtonName>
+      <InputMapping>JvsTwoP2ButtonUp</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Reach</ButtonName>
+      <InputMapping>JvsTwoP2ButtonDown</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Chi</ButtonName>
+      <InputMapping>JvsTwoP2ButtonLeft</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Ron</ButtonName>
+      <InputMapping>JvsTwoP2ButtonRight</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Pon</ButtonName>
+      <InputMapping>JvsTwoP2Button1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Statistics</ButtonName>
+      <InputMapping>Test</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Service</ButtonName>
+      <InputMapping>Service1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Memory Reset</ButtonName>
+      <InputMapping>Service2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Volume Up</ButtonName>
+      <InputMapping>TPSystem1</InputMapping>
+      <Hint>Emulator hotkey</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Volume Down</ButtonName>
+      <InputMapping>TPSystem2</InputMapping>
+      <Hint>Emulator hotkey</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu</ButtonName>
+      <InputMapping>TPSystem3</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Up</ButtonName>
+      <InputMapping>TPSystem4</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Down</ButtonName>
+      <InputMapping>TPSystem5</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Left</ButtonName>
+      <InputMapping>TPSystem6</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Right</ButtonName>
+      <InputMapping>TPSystem7</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Select</ButtonName>
+      <InputMapping>TPSystem8</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+  </JoystickButtons>
+</GameProfile>

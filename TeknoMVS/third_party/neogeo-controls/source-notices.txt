@@ -1,0 +1,11 @@
+Original joystick.cpp/.h, mahjong.cpp/.h, kizuna4p.cpp/.h irrmaze.cpp/.h and dial.cpp/.h headers:
+// license:BSD-3-Clause
+// copyright-holders:Fabio Priuli
+
+Original neogeo.cpp parallel controller-routing header:
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail,Ernesto Corvi,Andrew Prime,Zsolt Vasvari
+// thanks-to:Fuzz
+
+No years are specified by these headers. Complete component terms are in
+../mame/LICENSE.txt. These notices do not apply to TeknoMVS as a whole.

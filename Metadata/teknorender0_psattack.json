@@ -1,0 +1,8 @@
+{
+  "game_name": "P's Attack",
+  "game_genre": "Shooter",
+  "icon_name": "",
+  "platform": "MagicEyes VRender0+",
+  "release_year": "2004",
+  "general_issues": "Select psattack.zip. psattack.chd is the Game CHD; when it is empty, psattack\\psattack.chd beside the ZIP is used."
+}

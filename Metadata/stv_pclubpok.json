@@ -1,0 +1,8 @@
+{
+  "game_name": "Print Club Pokemon B",
+  "game_genre": "Arcade",
+  "icon_name": "",
+  "platform": "Sega ST-V (Titan)",
+  "release_year": "1999",
+  "general_issues": "Select pclubpok.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. The camera and printer are not emulated."
+}

@@ -1,0 +1,67 @@
+{
+  "version": "0.1.0.13",
+  "protected": true,
+  "sourceRevision": "3b77f9926aa19fd28256aa2c541d31c1744468ff",
+  "files": {
+    "licenses/third-party/AsmJit-Zlib.txt": {
+      "bytes": 875,
+      "sha256": "4cdf0c8f4ab8d54a8f8eff9052da14a95f5badddc00c2cfd6b9d8a87eb87d71b"
+    },
+    "licenses/third-party/JsonCpp-MIT.txt": {
+      "bytes": 1112,
+      "sha256": "b7dce285cf0b057c9f6790b3602f3ae80d968909ab0055b72928738b7df18036"
+    },
+    "licenses/third-party/MAME-5838-BSD-3-Clause.txt": {
+      "bytes": 1557,
+      "sha256": "7c02fba0f3f7c46ed883d86fa03efff36909e83d132848f6e7efb5d3bdf8335d"
+    },
+    "licenses/third-party/MAME-5881-BSD-3-Clause.txt": {
+      "bytes": 1530,
+      "sha256": "4bd89825196199bfe96a66a62a04d9191264ce03ed4d391a90092836b255c6bb"
+    },
+    "licenses/third-party/MAME-ADSP21XX-BSD-3-Clause.txt": {
+      "bytes": 1495,
+      "sha256": "da17b01d924406adcd48f25801f1ab5868af0de4feec49085f29baa6859b666c"
+    },
+    "licenses/third-party/MAME-SCSP-BSD-3-Clause.txt": {
+      "bytes": 1502,
+      "sha256": "ac2cc08728f4879ae53031fba92820a0225aa070db25ea1f02333790d4ebf479"
+    },
+    "licenses/third-party/MAME-SH2-DRC-BSD-3-Clause.txt": {
+      "bytes": 1497,
+      "sha256": "370976b292b3b762d19daefb9eab7d06eb35faeceb07287ff91a1f6658b1e9fe"
+    },
+    "licenses/third-party/MAME-STV-Metadata-CC0-1.0.txt": {
+      "bytes": 6762,
+      "sha256": "daa216b67f1f917d3d0f69c93d8b191e848a1cd10694b723ab61eab72d3ae9fd"
+    },
+    "licenses/third-party/MAME-UML-BSD-3-Clause.txt": {
+      "bytes": 1631,
+      "sha256": "19f28f3878c5f0bc3e6457ace9b2bd5b8a7217078a685e56c63199ec9d5b65c6"
+    },
+    "NOTICE.md": {
+      "bytes": 29768,
+      "sha256": "6cbee70ccab758d952fa801e244d8a00bf557b92fbe33ebc85c6b698d88d8de3"
+    },
+    "openxr_loader.dll": {
+      "bytes": 2669568,
+      "sha256": "c03b44a09072dc276aabe5b390f642054fac83b38c1c575fcfce56f0efc37ea4"
+    },
+    "TeknoSTV.exe": {
+      "bytes": 12634280,
+      "sha256": "17057c3a001cc1835702b671ad592e0b0e3b230bcdaf963ea979b5e7d15f30af"
+    },
+    "third_party/enet/LICENSE": {
+      "bytes": 1067,
+      "sha256": "3c326d1182a09bdd48101b7eab2bf2312c76286e756b46cd24844359d7dfecf3"
+    },
+    "third_party/lz4/LICENSE": {
+      "bytes": 1336,
+      "sha256": "e1450c7fad9e5735effa8f3743e40e0f156e1f14dbb9c22730694efbba833031"
+    },
+    "third_party/openxr/licenses/LICENSE": {
+      "bytes": 11562,
+      "sha256": "f2ffa5942b316849be283deaeb2912e2e5b5b17e91012bede8210210ff3e91e7"
+    }
+  }
+}

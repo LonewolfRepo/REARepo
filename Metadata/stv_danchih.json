@@ -1,0 +1,8 @@
+{
+  "game_name": "Danchi de Hanafuda",
+  "game_genre": "Arcade",
+  "icon_name": "",
+  "platform": "Sega ST-V (Titan)",
+  "release_year": "1999",
+  "general_issues": "Select danchih.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. Joystick wiring qualified in TeknoSTV; MAME documents a mahjong panel."
+}

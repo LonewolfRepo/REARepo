@@ -1,0 +1,4 @@
+OpenXR Headers
+
+Copyright 2017-2026 The Khronos Group Inc.
+Licensed under Apache License, Version 2.0; see Apache-2.0.txt.

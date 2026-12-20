@@ -1,0 +1,7 @@
+{
+  "game_name": "Waku Waku Safari",
+  "game_genre": "Arcade",
+  "icon_name": "",
+  "platform": "Sega ST-V (Titan)",
+  "general_issues": "Select wasafari.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. MAME documents a winch control; standard joystick wiring here."
+}

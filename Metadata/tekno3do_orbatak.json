@@ -1,0 +1,14 @@
+{
+  "game_name": "Orbatak (prototype)",
+  "game_genre": "Action",
+  "icon_name": "tekno3do_orbatak.png",
+  "platform": "American Laser Games 3DO",
+  "release_year": "1995",
+  "nvidia": "OK",
+  "nvidia_issues": null,
+  "amd": "OK",
+  "amd_issues": null,
+  "intel": "OK",
+  "intel_issues": null,
+  "general_issues": "User-supplied CHD (orbatak.chd) and ALG 3DO BIOS ROM set (alg3do.zip) required."
+}

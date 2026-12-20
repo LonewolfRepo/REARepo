@@ -1,0 +1,8 @@
+{
+  "game_name": "Speed Up",
+  "game_genre": "Racing",
+  "icon_name": "",
+  "platform": "Gaelco 3D",
+  "release_year": "1996",
+  "general_issues": "User-supplied MAME ROM sets required. Select speedup.zip as the game file and keep tms320c31.zip in the same folder. Online rooms link two to four cabinets."
+}

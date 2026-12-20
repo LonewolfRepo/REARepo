@@ -1,0 +1,299 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameProfile>
+  <ProfileName>teknonaomi_shootplm</ProfileName>
+  <GamePath />
+  <GameNameInternal>Shootout Pool Prize (Export) / Shootout Pool The Medal (Japan) Version B</GameNameInternal>
+  <EmulationProfile>TeknoNaomi</EmulationProfile>
+  <EmulatorType>TeknoNaomi</EmulatorType>
+  <GameProfileRevision>21</GameProfileRevision>
+  <Is64Bit>true</Is64Bit>
+  <ExecutableName>shootplm.zip</ExecutableName>
+  <HasTwoExecutables>false</HasTwoExecutables>
+  <HasSeparateTestMode>false</HasSeparateTestMode>
+  <DevOnly>false</DevOnly>
+  <Patreon>true</Patreon>
+  <HasTpoSupport>false</HasTpoSupport>
+  <GameVersion>shootplm</GameVersion>
+  <ConfigValues>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Input API</FieldName>
+      <Hint>Choose RawInputTrackball and select P1 Trackball Device for a mouse or trackball. For a controller, bind the horizontal and vertical speed axes.</Hint>
+      <FieldValue>XInput</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>DirectInput</string>
+        <string>XInput</string>
+        <string>RawInputTrackball</string>
+        <string>MergedInput</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Region</FieldName>
+      <FieldValue>Auto</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Auto</string>
+        <string>Japan</string>
+        <string>USA</string>
+        <string>Export</string>
+        <string>Korea</string>
+      </FieldOptions>
+      <Hint>Select the regional BIOS. Auto keeps the normal game default. The selected game revision must support the region; Japan-only software is not translated.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Save Root</FieldName>
+      <FieldValue />
+      <FieldType>Text</FieldType>
+      <Hint>Empty uses TeknoNaomi/state. Saves are kept separately for this exact revision.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>HideCursor</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>DisplayMode</FieldName>
+      <FieldValue>Windowed</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Windowed</string>
+        <string>Fullscreen</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Internal Resolution</FieldName>
+      <FieldValue>4</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>1</string>
+        <string>2</string>
+        <string>3</string>
+        <string>4</string>
+        <string>5</string>
+        <string>6</string>
+        <string>7</string>
+        <string>8</string>
+        <string>9</string>
+        <string>10</string>
+        <string>11</string>
+        <string>12</string>
+        <string>13</string>
+        <string>14</string>
+        <string>15</string>
+        <string>16</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Widescreen</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Render additional 3D scenery at 16:9. HUDs and fixed 2D screens stay centered; vertical games retain their original layout.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Outputs</FieldName>
+      <FieldValue>Windows Outputs</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <Hint>Send cabinet outputs through Windows or the network.</Hint>
+      <FieldOptions>
+        <string>Windows Outputs</string>
+        <string>Network Outputs</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Presentation Filter</FieldName>
+      <FieldValue>ssaa</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>nearest</string>
+        <string>linear</string>
+        <string>bicubic</string>
+        <string>lanczos</string>
+        <string>ssaa</string>
+      </FieldOptions>
+      <Hint>How the rendered image is scaled to the window. ssaa averages every rendered pixel (best above 1x Internal Resolution); bicubic and lanczos sharpen; nearest keeps hard pixels; linear is the cheapest smooth filter.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>CRT Shader</FieldName>
+      <FieldValue>None</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>None</string>
+        <string>Lottes</string>
+        <string>Lottes Downsample</string>
+      </FieldOptions>
+      <Hint>Timothy Lottes' CRT scanlines and shadow mask on the native line grid. Lottes keeps the enhanced resolution; Lottes Downsample resolves to native pixels first. Replaces the Presentation Filter.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Use Bezel</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Load TeknoNaomi/bezels/SET.png, then the parent set's PNG, then default.png. PNG alpha defines the game opening. Ignored while Widescreen is in effect; vertical games keep their original layout and the bezel.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>VSync</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Show frames only when the display refreshes, which stops tearing. Game speed stays the same, so a display that is not close to 60 Hz may repeat or skip an occasional frame. Off shows each frame as soon as it is ready, for slightly lower input delay.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Use Keyboard/Button For Axis</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Enable for keyboard keys or buttons controlling axes. Disable for analog sticks, wheels and pedals. Hidden bindings are retained.</Hint>
+    </FieldInformation>
+  </ConfigValues>
+  <JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Test</ButtonName>
+      <InputMapping>Test</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Service</ButtonName>
+      <InputMapping>Service1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Coin 1</ButtonName>
+      <InputMapping>Coin1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Start / Mode</ButtonName>
+      <InputMapping>P1ButtonStart</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Trackball Device</ButtonName>
+      <InputMapping>P1Trackball</InputMapping>
+      <HideWithDirectInput>true</HideWithDirectInput>
+      <HideWithXInput>true</HideWithXInput>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Trackball Horizontal Speed</ButtonName>
+      <InputMapping>Analog0</InputMapping>
+      <AnalogType>AnalogJoystick</AnalogType>
+      <HideWithRawInput>true</HideWithRawInput>
+      <HideWithRawInputTrackball>true</HideWithRawInputTrackball>
+      <Hint>Bind an analog stick, wheel or pedal. Enable Use Keyboard/Buttons for axis to use keys or buttons instead.</Hint>
+      <HideWithKeyboardForAxis>true</HideWithKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Trackball Vertical Speed</ButtonName>
+      <InputMapping>Analog2</InputMapping>
+      <AnalogType>AnalogJoystick</AnalogType>
+      <HideWithRawInput>true</HideWithRawInput>
+      <HideWithRawInputTrackball>true</HideWithRawInputTrackball>
+      <Hint>Bind an analog stick, wheel or pedal. Enable Use Keyboard/Buttons for axis to use keys or buttons instead.</Hint>
+      <HideWithKeyboardForAxis>true</HideWithKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Cue Roll Speed</ButtonName>
+      <InputMapping>Analog4</InputMapping>
+      <AnalogType>AnalogJoystick</AnalogType>
+      <HideWithRawInput>true</HideWithRawInput>
+      <HideWithRawInputTrackball>true</HideWithRawInputTrackball>
+      <Hint>Bind an analog stick, wheel or pedal. Enable Use Keyboard/Buttons for axis to use keys or buttons instead.</Hint>
+      <HideWithKeyboardForAxis>true</HideWithKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Cue Tip Horizontal</ButtonName>
+      <InputMapping>Analog6</InputMapping>
+      <AnalogType>AnalogJoystick</AnalogType>
+      <HideWithRawInput>true</HideWithRawInput>
+      <HideWithRawInputTrackball>true</HideWithRawInputTrackball>
+      <Hint>Bind an analog stick, wheel or pedal. Enable Use Keyboard/Buttons for axis to use keys or buttons instead.</Hint>
+      <HideWithKeyboardForAxis>true</HideWithKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Cue Tip Vertical</ButtonName>
+      <InputMapping>Analog14</InputMapping>
+      <AnalogType>AnalogJoystickReverse</AnalogType>
+      <HideWithRawInput>true</HideWithRawInput>
+      <HideWithRawInputTrackball>true</HideWithRawInputTrackball>
+      <Hint>Bind an analog stick, wheel or pedal. Enable Use Keyboard/Buttons for axis to use keys or buttons instead.</Hint>
+      <HideWithKeyboardForAxis>true</HideWithKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Zoom In</ButtonName>
+      <InputMapping>P1ButtonUp</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Zoom Out</ButtonName>
+      <InputMapping>P1ButtonDown</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Cue Tip Left (Digital)</ButtonName>
+      <InputMapping>P1ButtonLeft</InputMapping>
+      <Hint>Keyboard/button control for P1 Cue Tip Horizontal. Disable Use Keyboard/Buttons for axis to use analog control.</Hint>
+      <HideWithoutKeyboardForAxis>true</HideWithoutKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Cue Tip Right (Digital)</ButtonName>
+      <InputMapping>P1ButtonRight</InputMapping>
+      <Hint>Keyboard/button control for P1 Cue Tip Horizontal. Disable Use Keyboard/Buttons for axis to use analog control.</Hint>
+      <HideWithoutKeyboardForAxis>true</HideWithoutKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Bet</ButtonName>
+      <InputMapping>P1Button1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Aim Left (Digital)</ButtonName>
+      <InputMapping>TPSystem1</InputMapping>
+      <Hint>Keyboard/button control for P1 Trackball Horizontal Speed. Disable Use Keyboard/Buttons for axis to use analog control.</Hint>
+      <HideWithoutKeyboardForAxis>true</HideWithoutKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Aim Right (Digital)</ButtonName>
+      <InputMapping>TPSystem2</InputMapping>
+      <Hint>Keyboard/button control for P1 Trackball Horizontal Speed. Disable Use Keyboard/Buttons for axis to use analog control.</Hint>
+      <HideWithoutKeyboardForAxis>true</HideWithoutKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Aim Up (Digital)</ButtonName>
+      <InputMapping>TPSystem3</InputMapping>
+      <Hint>Keyboard/button control for P1 Trackball Vertical Speed. Disable Use Keyboard/Buttons for axis to use analog control.</Hint>
+      <HideWithoutKeyboardForAxis>true</HideWithoutKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Aim Down (Digital)</ButtonName>
+      <InputMapping>TPSystem4</InputMapping>
+      <Hint>Keyboard/button control for P1 Trackball Vertical Speed. Disable Use Keyboard/Buttons for axis to use analog control.</Hint>
+      <HideWithoutKeyboardForAxis>true</HideWithoutKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Roll Cue Back (Digital)</ButtonName>
+      <InputMapping>ExtensionOne1</InputMapping>
+      <Hint>Keyboard/button control for P1 Cue Roll Speed. Disable Use Keyboard/Buttons for axis to use analog control.</Hint>
+      <HideWithoutKeyboardForAxis>true</HideWithoutKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Roll Cue Forward (Digital)</ButtonName>
+      <InputMapping>ExtensionOne2</InputMapping>
+      <Hint>Keyboard/button control for P1 Cue Roll Speed. Disable Use Keyboard/Buttons for axis to use analog control.</Hint>
+      <HideWithoutKeyboardForAxis>true</HideWithoutKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Cue Tip Up (Digital)</ButtonName>
+      <InputMapping>ExtensionOne3</InputMapping>
+      <Hint>Keyboard/button control for P1 Cue Tip Vertical. Disable Use Keyboard/Buttons for axis to use analog control.</Hint>
+      <HideWithoutKeyboardForAxis>true</HideWithoutKeyboardForAxis>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Cue Tip Down (Digital)</ButtonName>
+      <InputMapping>ExtensionOne4</InputMapping>
+      <Hint>Keyboard/button control for P1 Cue Tip Vertical. Disable Use Keyboard/Buttons for axis to use analog control.</Hint>
+      <HideWithoutKeyboardForAxis>true</HideWithoutKeyboardForAxis>
+    </JoystickButtons>
+  </JoystickButtons>
+</GameProfile>

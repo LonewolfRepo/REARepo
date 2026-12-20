@@ -1,0 +1,310 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameProfile>
+  <ProfileName>teknoeagle_virtpool</ProfileName>
+  <GamePath />
+  <GameNameInternal>Virtual Pool</GameNameInternal>
+  <EmulationProfile>TeknoEagle</EmulationProfile>
+  <EmulatorType>TeknoEagle</EmulatorType>
+  <GameProfileRevision>4</GameProfileRevision>
+  <Is64Bit>true</Is64Bit>
+  <ExecutableName>virtualpool.chd</ExecutableName>
+  <HasTwoExecutables>false</HasTwoExecutables>
+  <HasSeparateTestMode>false</HasSeparateTestMode>
+  <DevOnly>false</DevOnly>
+  <Patreon>true</Patreon>
+  <HasTpoSupport>true</HasTpoSupport>
+  <ConfigValues>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Game Revision</FieldName>
+      <FieldValue>teknoeagle_virtpool</FieldValue>
+      <FieldType>DynamicDropdown</FieldType>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Input API</FieldName>
+      <FieldValue>DirectInput</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>DirectInput</string>
+        <string>XInput</string>
+        <string>RawInputTrackball</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>BIOS ZIP</FieldName>
+      <FieldValue />
+      <FieldType>Text</FieldType>
+      <Hint>Optional path to virtpool.zip. Empty looks beside the game CHD, then in the folder above it, then in TeknoEagle\roms.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Controls</CategoryName>
+      <FieldName>Trackball Sensitivity X</FieldName>
+      <FieldValue>100</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>1</FieldMin>
+      <FieldMax>400</FieldMax>
+      <FieldStep>5</FieldStep>
+      <Hint>Scales the trackball's X motion. Percent, so 100 = 100%, 25 = 25%</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Controls</CategoryName>
+      <FieldName>Trackball Sensitivity Y</FieldName>
+      <FieldValue>100</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>1</FieldMin>
+      <FieldMax>400</FieldMax>
+      <FieldStep>5</FieldStep>
+      <Hint>Scales the trackball's Y motion. Percent, so 100 = 100%, 25 = 25%</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>HideCursor</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>DisplayMode</FieldName>
+      <FieldValue>Fullscreen</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Windowed</string>
+        <string>Fullscreen</string>
+      </FieldOptions>
+      <Hint>Fullscreen is borderless desktop output (F11 toggles while running).</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Internal Resolution</FieldName>
+      <FieldValue>2</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>1</string>
+        <string>2</string>
+        <string>3</string>
+        <string>4</string>
+        <string>5</string>
+        <string>6</string>
+        <string>7</string>
+        <string>8</string>
+        <string>9</string>
+        <string>10</string>
+        <string>11</string>
+        <string>12</string>
+        <string>13</string>
+        <string>14</string>
+        <string>15</string>
+        <string>16</string>
+      </FieldOptions>
+      <Hint>Vulkan rendering scale: 1 is the cabinet's own resolution, up to 16 times that. Online play always uses 2 on every PC.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Presentation Filter</FieldName>
+      <FieldValue>bicubic</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>nearest</string>
+        <string>linear</string>
+        <string>bicubic</string>
+        <string>sharp-bilinear</string>
+        <string>lanczos</string>
+        <string>ssaa</string>
+      </FieldOptions>
+      <Hint>Choose the Vulkan reconstruction filter. SSAA averages samples across each output pixel.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>CRT Shader</FieldName>
+      <FieldValue>None</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>None</string>
+        <string>Lottes</string>
+      </FieldOptions>
+      <Hint>Apply Timothy Lottes' CRT filter to the presented image.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Picture Layout</FieldName>
+      <FieldValue>4:3</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>4:3</string>
+        <string>Stretch</string>
+        <string>Integer fit</string>
+      </FieldOptions>
+      <Hint>Integer fit uses whole multiples of the cabinet height. Stretch fills the window.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Use Bezel</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Draw TeknoEagle\bezels\virtpool.png, else default.png around the picture. Not used with Picture Layout Stretch.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Side-by-Side Stereo</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Show both camera views on the desktop. OpenXR takes precedence.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>VSync</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Synchronize desktop presentation to display refresh. Does not change emulated timing.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Audio</CategoryName>
+      <FieldName>Mute Audio</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>VR</CategoryName>
+      <FieldName>Enable VR</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Present the game through OpenXR on a virtual cabinet screen. The desktop window remains a spectator view. Not used in online play.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>VR</CategoryName>
+      <FieldName>Head-Locked Screen</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Keep the virtual screen in front of your head as you move.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>VR</CategoryName>
+      <FieldName>Use VR Controls</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>When VR is enabled, the headset controllers drive the cabinet. Turn this off to keep using TPUI bindings in VR.</Hint>
+    </FieldInformation>
+  </ConfigValues>
+  <JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Test Menu</ButtonName>
+      <InputMapping>Test</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Service</ButtonName>
+      <InputMapping>Service1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Coin 1</ButtonName>
+      <InputMapping>Coin1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Coin 2</ButtonName>
+      <InputMapping>Coin2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Start</ButtonName>
+      <InputMapping>P1ButtonStart</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>English</ButtonName>
+      <InputMapping>P1Button1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Aim</ButtonName>
+      <InputMapping>P1Button2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Slop</ButtonName>
+      <InputMapping>P1Button3</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Button 4</ButtonName>
+      <InputMapping>P1Button4</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Trackball</ButtonName>
+      <InputMapping>P1Trackball</InputMapping>
+      <HideWithDirectInput>true</HideWithDirectInput>
+      <HideWithXInput>true</HideWithXInput>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Trackball X</ButtonName>
+      <InputMapping>Analog0</InputMapping>
+      <AnalogType>AnalogJoystick</AnalogType>
+      <HideWithRawInputTrackball>true</HideWithRawInputTrackball>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Trackball Y</ButtonName>
+      <InputMapping>Analog2</InputMapping>
+      <AnalogType>AnalogJoystickReverse</AnalogType>
+      <HideWithRawInputTrackball>true</HideWithRawInputTrackball>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Trackball Up</ButtonName>
+      <InputMapping>P1ButtonUp</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Trackball Down</ButtonName>
+      <InputMapping>P1ButtonDown</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Trackball Left</ButtonName>
+      <InputMapping>P1ButtonLeft</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Trackball Right</ButtonName>
+      <InputMapping>P1ButtonRight</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Cabinet Volume Up</ButtonName>
+      <InputMapping>P2ButtonUp</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Cabinet Volume Down</ButtonName>
+      <InputMapping>P2ButtonDown</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Master Volume Up</ButtonName>
+      <InputMapping>TPSystem1</InputMapping>
+      <Hint>Emulator hotkey</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Master Volume Down</ButtonName>
+      <InputMapping>TPSystem2</InputMapping>
+      <Hint>Emulator hotkey</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu</ButtonName>
+      <InputMapping>TPSystem3</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Up</ButtonName>
+      <InputMapping>TPSystem4</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Down</ButtonName>
+      <InputMapping>TPSystem5</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Left</ButtonName>
+      <InputMapping>TPSystem6</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Right</ButtonName>
+      <InputMapping>TPSystem7</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Select</ButtonName>
+      <InputMapping>TPSystem8</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+  </JoystickButtons>
+</GameProfile>

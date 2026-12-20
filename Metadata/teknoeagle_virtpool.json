@@ -1,0 +1,14 @@
+{
+  "game_name": "Virtual Pool",
+  "game_genre": "Sports",
+  "icon_name": "teknoeagle_virtpool.png",
+  "platform": "Incredible Technologies Eagle",
+  "release_year": "1998",
+  "nvidia": "OK",
+  "nvidia_issues": null,
+  "amd": "OK",
+  "amd_issues": null,
+  "intel": "OK",
+  "intel_issues": null,
+  "general_issues": "User-supplied CHD (virtualpool.chd) and MAME ROM set (virtpool.zip) required."
+}

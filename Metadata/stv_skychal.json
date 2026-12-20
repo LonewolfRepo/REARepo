@@ -1,0 +1,7 @@
+{
+  "game_name": "Sky Challenger",
+  "game_genre": "Arcade",
+  "icon_name": "",
+  "platform": "Sega ST-V (Titan)",
+  "general_issues": "Select skychal.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. The trackball and the payout hopper are not implemented."
+}

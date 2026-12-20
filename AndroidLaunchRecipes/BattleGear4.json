@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "recipeId": "BattleGear4.winlator.x86.v1",
+  "profileName": "BattleGear4",
+  "validated": true,
+  "containerTemplate": "teknoparrot-x86-v1",
+  "containerId": 1,
+  "guestArchitecture": "x86",
+  "runtimeRoot": "E:\\TeknoParrotRuntime",
+  "loaderExecutable": "OpenParrotWin32\\OpenParrotLoader.exe",
+  "workingDirectory": ".",
+  "libraryDirectory": "OpenParrotWin32",
+  "inputProtocol": "jvs-battle-gear",
+  "controlsProfileId": 9008,
+  "frameRateLimit": 60,
+  "compatibilityPreset": "battle-gear-4-original",
+  "arguments": [
+    ".\\OpenParrotWin32\\OpenParrot",
+    "{GameExecutable}"
+  ],
+  "import": {
+    "folderNameHints": [
+      "Battle Gear 4 (2005)"
+    ],
+    "executableCandidates": [
+      "game.exe"
+    ]
+  }
+}

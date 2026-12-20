@@ -1,0 +1,8 @@
+{
+  "game_name": "Area 51 (Atari Games license, Oct 25, 1995)",
+  "game_genre": "Shooter",
+  "icon_name": "",
+  "platform": "Atari CoJag",
+  "release_year": "1995",
+  "general_issues": "User-supplied MAME ROM set and CHD required. Select area51.zip (a merged set, or a split set with area51a.zip in the same folder) as the game file and area51.chd as the Game CHD."
+}

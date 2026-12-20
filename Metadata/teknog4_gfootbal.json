@@ -1,0 +1,11 @@
+{
+  "game_name": "Gaelco Football",
+  "game_genre": "Sports",
+  "icon_name": "",
+  "platform": "Gaelco G4",
+  "release_year": "2002",
+  "nvidia": "OK",
+  "amd": "OK",
+  "intel": "OK",
+  "general_issues": "Select gfootbal.zip. Select the exact set in Game Revision. Two players share one cabinet."
+}

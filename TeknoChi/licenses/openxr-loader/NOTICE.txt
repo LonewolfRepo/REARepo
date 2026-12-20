@@ -1,0 +1,17 @@
+Khronos OpenXR loader 1.1.62, unmodified official Windows binaries.
+Source: KhronosGroup/OpenXR-SDK, revision 57af7fc61f9f2d492580cb28aab6d0ea59d8d417.
+
+Loader and common implementation (Apache-2.0 OR MIT; Apache-2.0 selected):
+Copyright (c) 2017-2026 The Khronos Group Inc.
+Copyright (c) 2017-2019 Valve Corporation
+Copyright (c) 2017-2019 LunarG, Inc.
+Copyright (c) 2019 Collabora, Ltd.
+
+JsonCpp (MIT/public domain), statically included in the loader:
+Copyright (c) 2007-2010 Baptiste Lepilleur and The JsonCpp Authors.
+
+The full Apache-2.0, MIT and JsonCpp terms accompany this notice.
+The official binaries statically include Microsoft runtime components and import
+only Windows system libraries (KERNEL32 and ADVAPI32). Microsoft runtime terms
+remain applicable; TeknoChi's Microsoft C++ runtime notices also accompany them.
+No headset runtime, API layer, Android dependency, SDK tool or sample is shipped.

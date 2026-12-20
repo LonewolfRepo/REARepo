@@ -1,0 +1,11 @@
+{
+  "game_name": "Smashing Drive (Spain / Portugal)",
+  "game_genre": "Driving / Racing",
+  "icon_name": "",
+  "platform": "Gaelco G4",
+  "release_year": "2000",
+  "nvidia": "OK",
+  "amd": "OK",
+  "intel": "OK",
+  "general_issues": "Select smashdrvs.zip or the merged smashdrv.zip. Select the exact set in Game Revision. Cabinet Link connects two PCs over LAN."
+}

@@ -1,0 +1,7 @@
+OpenXR COPYING.adoc
+
+Copyright (c) 2020-2026 The Khronos Group Inc.
+Source: https://github.com/KhronosGroup/OpenXR-SDK/blob/release-1.1.62/COPYING.adoc
+Licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0):
+https://creativecommons.org/licenses/by/4.0/
+No substantive changes; source formatting may differ.

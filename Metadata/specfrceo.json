@@ -1,0 +1,14 @@
+{
+    "game_name": "Special Forces Elite Training (v01.01.01)",
+    "game_genre": "Shooter",
+    "icon_name": "specfrceo.png",
+    "platform": "ICE / Play Mechanix VP101",
+    "release_year": "2002",
+    "nvidia": "OK",
+    "nvidia_issues": null,
+    "amd": "OK",
+    "amd_issues": null,
+    "intel": "OK",
+    "intel_issues": null,
+    "general_issues": "User-supplied MAME ROM (specfrce.zip, the parent set holds the boot ROM) and CHD (sf010101.chd) required."
+}

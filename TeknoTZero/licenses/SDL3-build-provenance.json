@@ -1,0 +1,17 @@
+{
+  "component": "SDL3",
+  "version": "3.4.10",
+  "source_archive_sha256": "12b34280415ec8418c864408b93d008a20a6530687ee613d60bfbd20411f2785",
+  "source_files_verified": 2181,
+  "patched_files_normalized_sha256": {
+    "src/haptic/windows/SDL_dinputhaptic.c": "b8689d0e2458b087ff3c58b209460ed8091d9d42770e6258fd2aea3989d61694",
+    "src/joystick/windows/SDL_dinputjoystick.c": "2b4287b015150f758402a57ec9e10f16b005cc5f8d4cc7f00819b65542fe5f40"
+  },
+  "patch_scripts": {
+    "SDL3LogitechFFB.cmake": "58fc70eb736cd72c33beea35854ed1d671351a3601b3de14dbbd457cc5056c96",
+    "SDL3HapticDuration.cmake": "644d08ecdd01f980b19b2b302e174cd8af6f4932a44557dae97fa415a70a7a3a"
+  },
+  "binary": "SDL3.dll",
+  "binary_sha256": "35bb61b44f798303976d47ddb88419d81374006f86487e2c336d7ebba1d16d5c",
+  "passed": true
+}

@@ -1,0 +1,8 @@
+{
+  "game_name": "Microman Battle Charge",
+  "game_genre": "Arcade",
+  "icon_name": "",
+  "platform": "Sega ST-V (Titan)",
+  "release_year": "1999",
+  "general_issues": "Select micrombc.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. MAME documents a medal-style panel (power, magnet sensor); standard joystick wiring here."
+}

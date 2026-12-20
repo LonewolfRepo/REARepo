@@ -1,0 +1,8 @@
+{
+  "game_name": "Radiant Silvergun",
+  "game_genre": "Arcade",
+  "icon_name": "",
+  "platform": "Sega ST-V (Titan)",
+  "release_year": "1998",
+  "general_issues": "Select rsgun.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+}

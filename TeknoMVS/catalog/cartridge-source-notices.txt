@@ -1,0 +1,295 @@
+Original cartridge inventory source headers at 98eecf09f820302ce01a7a6480c3ced8ca3f2caa.
+No protection/decryption implementation is incorporated by this inventory.
+
+src/devices/bus/neogeo/boot_cthd.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/boot_cthd.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/boot_kof10th.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/boot_kof10th.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/boot_kof2k2.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/boot_kof2k2.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/boot_kof2k3.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/boot_kof2k3.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/boot_misc.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/boot_misc.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/boot_svc.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/boot_svc.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/carts.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/carts.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/cmc.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/cmc.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/fatfury2.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/fatfury2.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/kof2k2.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/kof2k2.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/kof98.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/kof98.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/mslugx.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/mslugx.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/pcm2.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/pcm2.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_cmc.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_cmc.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_cthd.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_cthd.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_fatfury2.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_fatfury2.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_kof2k2.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_kof2k2.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_kof2k3bl.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_kof2k3bl.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_kof98.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_kof98.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_misc.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_misc.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_mslugx.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith, David Haywood, Fabio Priuli, iq_132
+
+src/devices/bus/neogeo/prot_mslugx.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith, David Haywood, Fabio Priuli, iq_132
+
+src/devices/bus/neogeo/prot_pcm2.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_pcm2.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_pvc.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_pvc.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_sma.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli, Razoola, Mr.K
+
+src/devices/bus/neogeo/prot_sma.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/pvc.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/pvc.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/rom.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/rom.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/sbp.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/sbp.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/slot.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/slot.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/sma.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/sma.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_cmc.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/prot_cmc.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/cmc.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/cmc.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/mame/snk/neogeo_spr.cpp
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail,Ernesto Corvi,Andrew Prime,Zsolt Vasvari
+// thanks-to:Fuzz
+
+
+src/emu/emumem_hem.cpp
+// license:BSD-3-Clause
+// copyright-holders:Olivier Galibert
+
+src/emu/emumem_hem.h
+// license:BSD-3-Clause
+// copyright-holders:Olivier Galibert
+
+
+src/mame/snk/neogeo.cpp
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail,Ernesto Corvi,Andrew Prime,Zsolt Vasvari
+
+
+src/devices/sound/ymopn.cpp
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles
+
+src/devices/sound/ymopn.h
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles
+
+src/devices/sound/ymfm_mame.h
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles
+
+
+src/emu/machine.cpp
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles
+
+src/emu/device.cpp
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles
+
+src/lib/util/endianness.h
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles, Vas Crabb

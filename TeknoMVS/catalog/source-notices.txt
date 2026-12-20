@@ -1,0 +1,11 @@
+Original Neo Geo and dedicated JAMMA PCB driver metadata headers:
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail,Ernesto Corvi,Andrew Prime,Zsolt Vasvari
+// thanks-to:Fuzz
+
+Original Neo Geo cartridge registry metadata header:
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+Full component terms are retained in ../third_party/mame/LICENSE.txt. These notices apply to
+the generated source metadata, not to TeknoMVS as a whole.

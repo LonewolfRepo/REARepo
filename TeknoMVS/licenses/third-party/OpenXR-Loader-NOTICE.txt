@@ -1,0 +1,9 @@
+OpenXR Loader
+
+Copyright (c) 2017-2026 The Khronos Group Inc.
+Copyright (c) 2017-2019 Valve Corporation
+Copyright (c) 2017-2019 LunarG, Inc.
+Copyright (c) 2019 Collabora, Ltd.
+
+Licensed under Apache License, Version 2.0; see Apache-2.0.txt.
+The embedded JsonCpp component is used under its MIT option; see JsonCpp.txt.

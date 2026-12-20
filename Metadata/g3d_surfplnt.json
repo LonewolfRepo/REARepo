@@ -1,0 +1,8 @@
+{
+  "game_name": "Surf Planet",
+  "game_genre": "Sports",
+  "icon_name": "",
+  "platform": "Gaelco 3D",
+  "release_year": "1997",
+  "general_issues": "User-supplied MAME ROM sets required. Select surfplnt.zip as the game file and keep tms320c31.zip in the same folder. Online rooms link two cabinets."
+}

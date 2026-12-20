@@ -1,0 +1,8 @@
+{
+  "game_name": "Mausuke no Ojama the World",
+  "game_genre": "Arcade",
+  "icon_name": "",
+  "platform": "Sega ST-V (Titan)",
+  "release_year": "1996",
+  "general_issues": "Select mausuke.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+}

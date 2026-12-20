@@ -1,0 +1,14 @@
+{
+  "game_name": "Mad Dog II: The Lost Gold",
+  "game_genre": "Shooter",
+  "icon_name": "tekno3do_md23do.png",
+  "platform": "American Laser Games 3DO",
+  "release_year": "199?",
+  "nvidia": "OK",
+  "nvidia_issues": null,
+  "amd": "OK",
+  "amd_issues": null,
+  "intel": "OK",
+  "intel_issues": null,
+  "general_issues": "User-supplied CHD (mad dog ii.chd) and ALG 3DO BIOS ROM set (alg3do.zip) required."
+}

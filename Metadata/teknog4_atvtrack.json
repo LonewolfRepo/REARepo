@@ -1,0 +1,11 @@
+{
+  "game_name": "ATV Track (set 1)",
+  "game_genre": "Driving / Racing",
+  "icon_name": "",
+  "platform": "Gaelco G4",
+  "release_year": "2002",
+  "nvidia": "OK",
+  "amd": "OK",
+  "intel": "OK",
+  "general_issues": "Select atvtrack.zip. Select the exact set in Game Revision. Cabinet Link connects two PCs over LAN."
+}

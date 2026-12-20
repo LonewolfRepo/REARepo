@@ -1,0 +1,688 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameProfile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <GamePath />
+  <GamePath2 />
+  <TestMenuParameter />
+  <TestMenuIsExecutable>false</TestMenuIsExecutable>
+  <ExtraParameters />
+  <EmulationProfile>TeknoModel2</EmulationProfile>
+  <GameProfileRevision>18</GameProfileRevision>
+  <HasSeparateTestMode>false</HasSeparateTestMode>
+  <EmulatorType>TeknoModel2</EmulatorType>
+  <Is64Bit>true</Is64Bit>
+  <ExecutableName>powsled.zip</ExecutableName>
+  <HasTwoExecutables>false</HasTwoExecutables>
+  <Patreon>false</Patreon>
+  <DevOnly>false</DevOnly>
+  <ConfigValues>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Game Version</FieldName>
+      <FieldValue>powsled</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>powsled</string>
+        <string>powsledr</string>
+        <string>powsledm</string>
+      </FieldOptions>
+      <Hint>Choose powsled to play. Local play starts the relay (powsledr) and main controller (powsledm) automatically.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Input API</FieldName>
+      <FieldValue>DirectInput</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>DirectInput</string>
+        <string>XInput</string>
+        <string>RawInput</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Outputs</FieldName>
+      <FieldValue>Windows Outputs</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Windows Outputs</string>
+        <string>Network Outputs</string>
+        <string>Windows and Network Outputs</string>
+        <string>Off</string>
+      </FieldOptions>
+      <Hint>Send cabinet outputs through Windows, the network, both, or neither.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>HideCursor</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>DisplayMode</FieldName>
+      <FieldValue>Fullscreen</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Windowed</string>
+        <string>Fullscreen</string>
+        <string>Exclusive Fullscreen</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Window Width</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Numeric</FieldType>
+      <FieldMin>0</FieldMin>
+      <FieldMax>16384</FieldMax>
+      <Hint>Starting window width in pixels. 0 selects the automatic width. Custom widths start at 496 pixels.</Hint>
+      <VisibleWhen>DisplayMode</VisibleWhen>
+      <VisibleWhenValue>Windowed</VisibleWhenValue>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Window Height</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Numeric</FieldType>
+      <FieldMin>0</FieldMin>
+      <FieldMax>16384</FieldMax>
+      <Hint>Starting window height in pixels. 0 selects the automatic height. Custom heights start at 384 pixels.</Hint>
+      <VisibleWhen>DisplayMode</VisibleWhen>
+      <VisibleWhenValue>Windowed</VisibleWhenValue>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Disable VSync</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Allow the display to update without waiting for vertical sync. May cause tearing. Game speed stays the same.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Internal Resolution</FieldName>
+      <FieldValue>4</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>1</string>
+        <string>2</string>
+        <string>3</string>
+        <string>4</string>
+        <string>5</string>
+        <string>6</string>
+        <string>7</string>
+        <string>8</string>
+        <string>9</string>
+        <string>10</string>
+        <string>11</string>
+        <string>12</string>
+        <string>13</string>
+        <string>14</string>
+        <string>15</string>
+        <string>16</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Presentation Filter</FieldName>
+      <FieldValue>linear</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>nearest</string>
+        <string>linear</string>
+        <string>sharp-bilinear</string>
+        <string>bicubic</string>
+        <string>lanczos</string>
+        <string>ssaa</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Picture Effects</CategoryName>
+      <FieldName>Anti-Aliasing</FieldName>
+      <FieldValue>Off</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Off</string>
+        <string>MSAA 2x</string>
+        <string>MSAA 4x</string>
+        <string>MSAA 8x</string>
+      </FieldOptions>
+      <Hint>Smooth the edges of 3D polygons. At high internal resolutions the renderer may use fewer samples.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Picture Effects</CategoryName>
+      <FieldName>FXAA</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Smooth edges across the composed image. May soften the picture slightly.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Picture Effects</CategoryName>
+      <FieldName>Texture Filtering</FieldName>
+      <FieldValue>Off</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Off</string>
+        <string>Anisotropic 2x</string>
+        <string>Anisotropic 4x</string>
+        <string>Anisotropic 8x</string>
+        <string>Anisotropic 16x</string>
+      </FieldOptions>
+      <Hint>Improve detail in textures seen at an angle.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Picture Effects</CategoryName>
+      <FieldName>Sharpening (%)</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>0</FieldMin>
+      <FieldMax>100</FieldMax>
+      <Hint>Increase contrast at edges. 0 turns sharpening off.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Picture Effects</CategoryName>
+      <FieldName>Bloom (%)</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>0</FieldMin>
+      <FieldMax>100</FieldMax>
+      <Hint>Add a soft glow around bright areas. 0 turns bloom off.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Picture Effects</CategoryName>
+      <FieldName>Saturation (%)</FieldName>
+      <FieldValue>100</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>0</FieldMin>
+      <FieldMax>200</FieldMax>
+      <Hint>100 preserves the original colours. 0 produces greyscale.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Picture Effects</CategoryName>
+      <FieldName>Gamma (%)</FieldName>
+      <FieldValue>100</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>50</FieldMin>
+      <FieldMax>200</FieldMax>
+      <Hint>100 preserves the original gamma. Higher values brighten mid-tones.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Picture Effects</CategoryName>
+      <FieldName>Black Level Cutoff</FieldName>
+      <FieldValue>-1</FieldValue>
+      <FieldType>Numeric</FieldType>
+      <FieldMin>-1</FieldMin>
+      <FieldMax>254</FieldMax>
+      <Hint>-1 follows the cabinet video levels. 0–254 forces a fixed RGB black cutoff.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Picture Effects</CategoryName>
+      <FieldName>Replace Textures</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Use PNG replacements from TeknoModel2\textures\SET. Missing replacements keep the original textures.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Picture Effects</CategoryName>
+      <FieldName>Dump Textures</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Save each drawn texture once to TeknoModel2\textures\dump\SET for creating replacements.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Ray Tracing</CategoryName>
+      <FieldName>Ray-Traced Ambient Occlusion (%)</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>0</FieldMin>
+      <FieldMax>100</FieldMax>
+      <Hint>Darken surfaces where nearby geometry blocks ambient light. Requires Vulkan ray-query support. 0 disables the effect.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Ray Tracing</CategoryName>
+      <FieldName>Ray-Traced Shadows (%)</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>0</FieldMin>
+      <FieldMax>100</FieldMax>
+      <Hint>Cast shadows using the direction of the game’s light. Requires Vulkan ray-query support. 0 disables the effect.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Ray Tracing</CategoryName>
+      <FieldName>Ray-Traced Global Illumination (%)</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>0</FieldMin>
+      <FieldMax>100</FieldMax>
+      <Hint>Add one bounce of light reflected from nearby surfaces. Requires Vulkan ray-query support. 0 disables the effect.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Audio</CategoryName>
+      <FieldName>Mute Audio</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Audio</CategoryName>
+      <FieldName>Volume (%)</FieldName>
+      <FieldValue>100</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>0</FieldMin>
+      <FieldMax>800</FieldMax>
+      <Hint>Volume relative to the cabinet’s calibrated level. 100 is normal. The in-game master volume is applied separately.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Audio</CategoryName>
+      <FieldName>Audio Mode</FieldName>
+      <FieldValue>Stereo</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Stereo</string>
+        <string>Surround</string>
+        <string>Headphones</string>
+      </FieldOptions>
+      <Hint>Stereo keeps the cabinet mix. Surround uses a 5.1 or 7.1 speaker setup. Headphones simulates the cabinet speakers.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Audio</CategoryName>
+      <FieldName>Surround Layout</FieldName>
+      <FieldValue>Auto</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Auto</string>
+        <string>5.1</string>
+        <string>7.1</string>
+      </FieldOptions>
+      <Hint>Use the Windows speaker layout or choose 5.1 or 7.1.</Hint>
+      <VisibleWhen>Audio Mode</VisibleWhen>
+      <VisibleWhenValue>Surround</VisibleWhenValue>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>VR</CategoryName>
+      <FieldName>Enable VR</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Use the active OpenXR headset with Vulkan rendering.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>VR</CategoryName>
+      <FieldName>Use VR Controls</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Use OpenXR controllers in VR. Turn off to use TPUI bindings with head tracking. Hold controller Menu for VR settings; aim either hand and pull its trigger to select.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>VR</CategoryName>
+      <FieldName>VR Depth Override</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Numeric</FieldType>
+      <FieldMin>0</FieldMin>
+      <FieldMax>32</FieldMax>
+      <Hint>0 keeps the game’s saved depth. Choose 1 to 32 to override it in VR.</Hint>
+      <VisibleWhen>Enable VR</VisibleWhen>
+      <VisibleWhenValue>1</VisibleWhenValue>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>VR</CategoryName>
+      <FieldName>VR Screen Width (m)</FieldName>
+      <FieldValue />
+      <FieldType>Text</FieldType>
+      <Hint>From 0.25 to 8 metres. Leave empty to keep the headset’s saved screen width.</Hint>
+      <VisibleWhen>Enable VR</VisibleWhen>
+      <VisibleWhenValue>1</VisibleWhenValue>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>VR</CategoryName>
+      <FieldName>VR Screen Distance (m)</FieldName>
+      <FieldValue />
+      <FieldType>Text</FieldType>
+      <Hint>From 0.25 to 8 metres. Leave empty to keep the headset’s saved screen distance.</Hint>
+      <VisibleWhen>Enable VR</VisibleWhen>
+      <VisibleWhenValue>1</VisibleWhenValue>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>VR</CategoryName>
+      <FieldName>VR Head-Locked Screen</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Keep the virtual screen attached to the headset when you move your head.</Hint>
+      <VisibleWhen>Enable VR</VisibleWhen>
+      <VisibleWhenValue>1</VisibleWhenValue>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Storage</CategoryName>
+      <FieldName>Save Root</FieldName>
+      <FieldValue>.\TeknoModel2\nvram</FieldValue>
+      <FieldType>Text</FieldType>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Storage</CategoryName>
+      <FieldName>ROM Root</FieldName>
+      <FieldValue />
+      <FieldType>Text</FieldType>
+      <Hint>Optional directory containing the merged ROM ZIPs. Leave blank to use the folder containing the selected ZIP.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Storage</CategoryName>
+      <FieldName>Save State Slot File</FieldName>
+      <FieldValue />
+      <FieldType>Text</FieldType>
+      <Hint>Optional state file for the in-game Save and Load actions. A relative path starts in the TeknoParrotUI folder.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Storage</CategoryName>
+      <FieldName>Keep Game Settings</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Load and save cabinet settings, scores and VR placement. Turning this off starts a clean session without changing existing saves.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Picture Layout</FieldName>
+      <FieldValue>Preserve Aspect</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Preserve Aspect</string>
+        <string>Integer Scaling</string>
+        <string>Stretch</string>
+      </FieldOptions>
+      <Hint>Preserve Aspect fits the picture at its original shape. Integer Scaling uses whole multiples of the native picture. Stretch fills the window or display.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Side-by-Side 3D</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Show both eyes side by side for a 3D display. VR takes priority.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>3D Depth</FieldName>
+      <FieldValue>12</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>1</FieldMin>
+      <FieldMax>32</FieldMax>
+      <Hint>Adjust how far apart the two views are. Applies to desktop side-by-side 3D.</Hint>
+      <VisibleWhen>Side-by-Side 3D</VisibleWhen>
+      <VisibleWhenValue>1</VisibleWhenValue>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Stereo Convergence</FieldName>
+      <FieldValue />
+      <FieldType>Text</FieldType>
+      <Hint>Optional zero-disparity distance in game units, from 0.1 to 10000. Leave blank for the default. Applies to desktop stereo and VR.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Use Bezel</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Load TeknoModel2/bezels/ROMSET.png, falling back to default.png. PNG alpha defines the game opening.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>CRT Shader</FieldName>
+      <FieldValue>None</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>None</string>
+        <string>Lottes</string>
+        <string>Lottes Downsample</string>
+      </FieldOptions>
+      <Hint>Lottes retains enhanced resolution; Lottes Downsample resolves to native CRT pixels first.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Network</CategoryName>
+      <FieldName>Enable LAN</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Viper-style local multicast; no relay process or host address. The RIDE ID (color) of each sled follows Cabinet Number. A race also needs the Power Sled main and relay units.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Network</CategoryName>
+      <FieldName>Set Game Link Settings</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Sets RIDE ID (color) in the test menu from Cabinet Number: 1 silver, 2 red, 3 black, 4 yellow. Turn off to keep the RIDE ID chosen in the test menu.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Network</CategoryName>
+      <FieldName>Network Port</FieldName>
+      <FieldValue>42002</FieldValue>
+      <FieldType>Text</FieldType>
+      <Hint>Use the same UDP port on every cabinet, from 1 to 65535.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Network</CategoryName>
+      <FieldName>Cabinet Number</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>1</string>
+        <string>2</string>
+        <string>3</string>
+        <string>4</string>
+      </FieldOptions>
+      <Hint>Unique sled number from 1 to Cabinet Count: 1 silver, 2 red, 3 black, 4 yellow ride.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Network</CategoryName>
+      <FieldName>Cabinet Count</FieldName>
+      <FieldValue>2</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>2</string>
+        <string>3</string>
+        <string>4</string>
+      </FieldOptions>
+      <Hint>Same count on every cabinet, up to 4 for this game. All cabinets must be present before the ring starts.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Network</CategoryName>
+      <FieldName>Network Interface</FieldName>
+      <FieldValue>auto</FieldValue>
+      <FieldType>Text</FieldType>
+      <Hint>auto or the local IPv4 address of the LAN adapter. Use separate Save Roots for cabinets running on one PC.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Network</CategoryName>
+      <FieldName>Link Session</FieldName>
+      <FieldValue />
+      <FieldType>Text</FieldType>
+      <Hint>Use the same session name on every cabinet. Leave empty for session 1.</Hint>
+      <VisibleWhen>Enable LAN</VisibleWhen>
+      <VisibleWhenValue>1</VisibleWhenValue>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Network</CategoryName>
+      <FieldName>Link Peers</FieldName>
+      <FieldValue />
+      <FieldType>Text</FieldType>
+      <Hint>Leave empty for LAN multicast. For a direct UDP link, enter every other cabinet as N@HOST:PORT, separated by commas.</Hint>
+      <VisibleWhen>Enable LAN</VisibleWhen>
+      <VisibleWhenValue>1</VisibleWhenValue>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Network</CategoryName>
+      <FieldName>Network Diagnostics</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Print LAN or TPOnline peer and frame statistics every five seconds. TPO lobby launches automatically use direct peers and override the LAN settings.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Input</CategoryName>
+      <FieldName>Use Keyboard/Button For Axis</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Enable this to simulate pedal travel on the Left and Right axes. The Steer Left and Steer Right buttons work with this setting off.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Input</CategoryName>
+      <FieldName>Keyboard/Button Axis Pedal Sensitivity</FieldName>
+      <FieldValue>10</FieldValue>
+      <FieldType>Slider</FieldType>
+      <FieldMin>1</FieldMin>
+      <FieldMax>255</FieldMax>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Widescreen</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Widen the 3D view on the desktop. Aspect Ratio sets the shape. VR and side-by-side 3D take priority.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Aspect Ratio</FieldName>
+      <FieldValue>16:9</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>16:9</string>
+        <string>16:10</string>
+        <string>21:9</string>
+        <string>32:9</string>
+      </FieldOptions>
+      <Hint>Choose the width of the widescreen view.</Hint>
+      <VisibleWhen>Widescreen</VisibleWhen>
+      <VisibleWhenValue>1</VisibleWhenValue>
+    </FieldInformation>
+  </ConfigValues>
+  <JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Test Menu</ButtonName>
+      <InputMapping>Test</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Service</ButtonName>
+      <InputMapping>Service1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Coin</ButtonName>
+      <InputMapping>Coin1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Start</ButtonName>
+      <InputMapping>P1ButtonStart</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Coin</ButtonName>
+      <InputMapping>Coin2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Start</ButtonName>
+      <InputMapping>P2ButtonStart</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Service 2</ButtonName>
+      <InputMapping>Service2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Entry</ButtonName>
+      <InputMapping>P1Button1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Call</ButtonName>
+      <InputMapping>P1Button2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Entry</ButtonName>
+      <InputMapping>P2Button1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Call</ButtonName>
+      <InputMapping>P2Button2</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Cancel Network Check</ButtonName>
+      <InputMapping>P1Button3</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Cancel Error</ButtonName>
+      <InputMapping>P1Button4</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Steer Left</ButtonName>
+      <InputMapping>P1ButtonLeft</InputMapping>
+      <Hint>Key or button to select Semi Auto and steer left.</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Steer Right</ButtonName>
+      <InputMapping>P1ButtonRight</InputMapping>
+      <Hint>Key or button to select Manual and steer right.</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Steer Left</ButtonName>
+      <InputMapping>P2ButtonLeft</InputMapping>
+      <Hint>Key or button to steer left from the second seat.</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Steer Right</ButtonName>
+      <InputMapping>P2ButtonRight</InputMapping>
+      <Hint>Key or button to steer right from the second seat.</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Right</ButtonName>
+      <InputMapping>Analog0</InputMapping>
+      <AnalogType>Gas</AnalogType>
+      <Hint>Optional trigger or pedal for P1 Steer Right. Press past halfway.</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P1 Left</ButtonName>
+      <InputMapping>Analog2</InputMapping>
+      <AnalogType>Brake</AnalogType>
+      <Hint>Optional trigger or pedal for P1 Steer Left. Press past halfway.</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Right</ButtonName>
+      <InputMapping>Analog4</InputMapping>
+      <AnalogType>Gas</AnalogType>
+      <Hint>Optional trigger or pedal for P2 Steer Right. Press past halfway.</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>P2 Left</ButtonName>
+      <InputMapping>Analog6</InputMapping>
+      <AnalogType>Brake</AnalogType>
+      <Hint>Optional trigger or pedal for P2 Steer Left. Press past halfway.</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Master Volume Up</ButtonName>
+      <InputMapping>TPSystem1</InputMapping>
+      <Hint>Emulator volume</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Master Volume Down</ButtonName>
+      <InputMapping>TPSystem2</InputMapping>
+      <Hint>Emulator volume</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu</ButtonName>
+      <InputMapping>TPSystem3</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Up</ButtonName>
+      <InputMapping>TPSystem4</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Down</ButtonName>
+      <InputMapping>TPSystem5</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Left</ButtonName>
+      <InputMapping>TPSystem6</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Right</ButtonName>
+      <InputMapping>TPSystem7</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Select</ButtonName>
+      <InputMapping>TPSystem8</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+  </JoystickButtons>
+</GameProfile>

@@ -1,0 +1,8 @@
+Original Neo Geo sprite source header (neogeo_spr.cpp):
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail,Ernesto Corvi,Andrew Prime,Zsolt Vasvari
+// thanks-to:Fuzz
+
+The adapted renderer retains this header. Complete BSD-3-Clause terms are
+in ../mame/LICENSE.txt; copyright holders are identified above. This notice
+does not grant a public license to Tekno-owned portions of the project.

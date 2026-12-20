@@ -1,0 +1,8 @@
+{
+  "game_name": "Batman Forever",
+  "game_genre": "Arcade",
+  "icon_name": "",
+  "platform": "Sega ST-V (Titan)",
+  "release_year": "1996",
+  "general_issues": "Select batmanfr.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. MAME names the joystick buttons 1-3 Jump/Punch/Kick; they are TeknoParrot Button 2-4 here."
+}

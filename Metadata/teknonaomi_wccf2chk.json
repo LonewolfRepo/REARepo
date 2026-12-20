@@ -1,0 +1,11 @@
+{
+  "game_name": "World Club Champion Football Serie A 2002-2003 Drive Checker (CDV-10007)",
+  "game_genre": "Utility",
+  "icon_name": "",
+  "platform": "Sega NAOMI",
+  "release_year": "2004",
+  "nvidia": "OK",
+  "amd": "OK",
+  "intel": "OK",
+  "general_issues": "Disc-ejector utility; the current TeknoNaomi GD-ROM boot path cannot run it. MAME marks its security PIC as unused, not missing. Select naomigd.zip and the exact cdv-10007.chd under CHD Root. Dump integrity is independent of this launch limitation."
+}

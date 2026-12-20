@@ -1,0 +1,8 @@
+{
+  "game_name": "Area 51 / Maximum Force Duo (R3000, 2/10/98)",
+  "game_genre": "Shooter",
+  "icon_name": "",
+  "platform": "Atari CoJag",
+  "release_year": "1998",
+  "general_issues": "User-supplied MAME ROM set and CHD required. Select area51mx.zip (a merged set, or a split set with a51mxr3k.zip in the same folder) as the game file and area51mx.chd as the Game CHD."
+}

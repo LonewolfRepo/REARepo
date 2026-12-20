@@ -1,0 +1,8 @@
+{
+  "game_name": "The Swarm",
+  "game_genre": "Shooter",
+  "icon_name": "",
+  "platform": "Global VR PC Based",
+  "release_year": "2013",
+  "general_issues": "Keep the dump layout; Needed vcredist 2005 & 2008 (x86) and .NET Framework 3.5 installed"
+}

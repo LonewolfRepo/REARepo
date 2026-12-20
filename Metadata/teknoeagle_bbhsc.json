@@ -1,0 +1,14 @@
+{
+  "game_name": "Big Buck Hunter - Shooter's Challenge",
+  "game_genre": "Shooter",
+  "icon_name": "teknoeagle_bbhsc.png",
+  "platform": "Incredible Technologies Eagle",
+  "release_year": "2002",
+  "nvidia": "OK",
+  "nvidia_issues": null,
+  "amd": "OK",
+  "amd_issues": null,
+  "intel": "OK",
+  "intel_issues": null,
+  "general_issues": "User-supplied CHD (bbhsc_v1.60.01.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+}

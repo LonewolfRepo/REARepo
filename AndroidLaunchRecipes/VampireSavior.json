@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "recipeId": "VampireSavior.winlator.x86.v1",
+  "profileName": "VampireSavior",
+  "validated": true,
+  "containerTemplate": "teknoparrot-x86-v1",
+  "containerId": 1,
+  "guestArchitecture": "x86",
+  "runtimeRoot": "E:\\TeknoParrotRuntime",
+  "loaderExecutable": "OpenParrotWin32\\OpenParrotLoader.exe",
+  "workingDirectory": ".",
+  "libraryDirectory": "OpenParrotWin32",
+  "inputProtocol": "fast-io",
+  "controlsProfileId": 9002,
+  "frameRateLimit": 60,
+  "resolutionWidth": 640,
+  "resolutionHeight": 480,
+  "compatibilityPreset": "capcom-nesica-sd",
+  "performanceModeDefault": true,
+  "arguments": [
+    ".\\OpenParrotWin32\\OpenParrot",
+    "{GameExecutable}"
+  ],
+  "import": {
+    "folderNameHints": [
+      "Vampire Savior",
+      "303600"
+    ],
+    "executableCandidates": [
+      "game.exe"
+    ]
+  }
+}

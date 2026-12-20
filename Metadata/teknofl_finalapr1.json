@@ -1,0 +1,7 @@
+{
+  "game_name": "Final Lap R",
+  "game_genre": "Racing",
+  "icon_name": "",
+  "platform": "Namco System FL",
+  "general_issues": "Merged MAME ROM ZIP and namcoc75.zip required. Links up to 8 cabinets over LAN or TPOnline."
+}

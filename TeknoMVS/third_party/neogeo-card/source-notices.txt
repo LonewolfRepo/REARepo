@@ -1,0 +1,6 @@
+Original ng_memcard.cpp header at the frozen catalog revision:
+// license:BSD-3-Clause
+// copyright-holders:Miodrag Milanovic
+
+Complete BSD-3-Clause terms are in ../mame/LICENSE.txt; the holder is identified above.
+This notice grants no public license to Tekno-owned portions of the project.

@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameProfile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<GamePath></GamePath>
+	<TestMenuParameter></TestMenuParameter>
+	<TestMenuIsExecutable>false</TestMenuIsExecutable>
+	<ExtraParameters></ExtraParameters>
+	<TestMenuExtraParameters></TestMenuExtraParameters>
+	<EmulationProfile>EXVS2XB</EmulationProfile>
+	<GameProfileRevision>15</GameProfileRevision>
+	<HasSeparateTestMode>false</HasSeparateTestMode>
+	<EmulatorType>TeknoParrot</EmulatorType>
+	<RequiresAdmin>false</RequiresAdmin>
+	<ExecutableName>vsac25_Release.exe</ExecutableName>
+	<Patreon>false</Patreon>
+	<Is64Bit>true</Is64Bit>
+	<OnlineIdFieldName>OnlineID</OnlineIdFieldName>
+	<OnlineIdType>NamcoId</OnlineIdType>
+	<HasExvsOnTp>true</HasExvsOnTp>
+	<OnlineProfileURL>https://teknoparrot.com/OnlineProfile/EXVS2XB</OnlineProfileURL>
+	<ConfigValues>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Input API</FieldName>
+			<FieldValue>DirectInput</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>DirectInput</string>
+				<string>XInput</string>
+			</FieldOptions>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Game Gamepad Support</FieldName>
+			<FieldValue>Game Default</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>Game Default</string>
+				<string>On</string>
+				<string>Off</string>
+			</FieldOptions>
+			<Hint>The test menu's GAME PAD setting: whether the game reads XInput controllers itself. Off when your controller is bound here with the XInput API, else the game sees it twice. Game Default keeps the test menu's setting.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Graphics</CategoryName>
+			<FieldName>DisplayMode</FieldName>
+			<FieldValue>Fullscreen Windowed</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>Windowed</string>
+				<string>Fullscreen</string>
+				<string>Fullscreen Windowed</string>
+			</FieldOptions>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>FpsLimitEnable</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Limit to 60fps in case you have a HFR monitor</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Small Window</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Restores the games original 1440x810 window size in windowed mode instad of scaling it to the native game resolution of 1080p</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Terminal Mode</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Game will boot as a Live Monitor cabinet when this is enabled.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>OnlineID</FieldName>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>Your card ID, click on the Online Profile button to obtain it.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Emulate Live Monitor</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Emulates the Live Monitor (the store server cabinet) inside the game, so no extra machine is needed. Cabinets on the same network share one.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Graphics</CategoryName>
+			<FieldName>Use Custom Resolution</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Render the game at Resolution Width x Resolution Height instead of 1920x1080. The UI is laid out for 16:9.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Graphics</CategoryName>
+			<FieldName>Resolution Width</FieldName>
+			<FieldValue>1920</FieldValue>
+			<FieldType>Numeric</FieldType>
+			<FieldMin>320</FieldMin>
+			<FieldMax>7680</FieldMax>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Graphics</CategoryName>
+			<FieldName>Resolution Height</FieldName>
+			<FieldValue>1080</FieldValue>
+			<FieldType>Numeric</FieldType>
+			<FieldMin>180</FieldMin>
+			<FieldMax>4320</FieldMax>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Graphics</CategoryName>
+			<FieldName>Render Scale</FieldName>
+			<FieldValue>100</FieldValue>
+			<FieldType>Numeric</FieldType>
+			<FieldMin>25</FieldMin>
+			<FieldMax>200</FieldMax>
+			<Hint>The 3D picture's size in percent of the resolution (25 to 200). The UI always uses the full resolution. 200 renders the 3D at twice the width and height and gives the smoothest edges.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Graphics</CategoryName>
+			<FieldName>Anti-Aliasing</FieldName>
+			<FieldValue>FXAA</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>Off</string>
+				<string>FXAA</string>
+				<string>SMAA</string>
+			</FieldOptions>
+			<Hint>FXAA: the game's own, on the stages that use it. SMAA: sharper edges on every stage.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Graphics</CategoryName>
+			<FieldName>Upscaler</FieldName>
+			<FieldValue>FSR</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>FSR</string>
+				<string>Bilinear</string>
+			</FieldOptions>
+			<Hint>How a 3D picture smaller than the resolution (Render Scale below 100) is stretched to it. FSR: AMD FidelityFX Super Resolution 1, sharper. Bilinear: the game's own.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Graphics</CategoryName>
+			<FieldName>FSR Sharpening</FieldName>
+			<FieldValue>90</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>0</FieldMin>
+			<FieldMax>100</FieldMax>
+			<FieldOptions></FieldOptions>
+			<Hint>How much FSR sharpens the stretched picture, from 0 (softest) to 100 (sharpest).</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>LiveMonitorMode</FieldName>
+			<FieldValue>Auto</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>Auto</string>
+				<string>Solo</string>
+				<string>Host</string>
+			</FieldOptions>
+			<Hint>Auto: the emulated Live Monitors of a network pick one of them, and stay quiet next to a real one. Solo: this cabinet only. Host: always serve the network.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Live Monitor</CategoryName>
+			<FieldName>Free Play</FieldName>
+			<FieldValue>Game Default</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>Game Default</string>
+				<string>On</string>
+				<string>Off</string>
+			</FieldOptions>
+			<Hint>Play without credits. The emulated Live Monitor hands it to every cabinet it serves. Game Default keeps the game's setting.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Live Monitor</CategoryName>
+			<FieldName>CPU Battle</FieldName>
+			<FieldValue>Game Default</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>Game Default</string>
+				<string>On</string>
+				<string>Off</string>
+			</FieldOptions>
+			<Hint>Whether players can pick CPU battles (arcade courses). The emulated Live Monitor hands it to every cabinet it serves. Game Default keeps the game's setting.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Live Monitor</CategoryName>
+			<FieldName>Training Mode</FieldName>
+			<FieldValue>Game Default</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>Game Default</string>
+				<string>On</string>
+				<string>Off</string>
+			</FieldOptions>
+			<Hint>Whether players can pick training. The emulated Live Monitor hands it to every cabinet it serves. Game Default keeps the game's setting.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Live Monitor</CategoryName>
+			<FieldName>Start Cost</FieldName>
+			<FieldValue>Game Default</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>Game Default</string>
+				<string>1</string>
+				<string>2</string>
+				<string>3</string>
+				<string>4</string>
+				<string>5</string>
+				<string>6</string>
+				<string>7</string>
+				<string>8</string>
+				<string>9</string>
+			</FieldOptions>
+			<Hint>Credits to start a game. The emulated Live Monitor hands it to every cabinet it serves. Game Default keeps the game's setting.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Live Monitor</CategoryName>
+			<FieldName>Plus Coin Cost</FieldName>
+			<FieldValue>Game Default</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>Game Default</string>
+				<string>1</string>
+				<string>2</string>
+				<string>3</string>
+				<string>4</string>
+				<string>5</string>
+				<string>6</string>
+				<string>7</string>
+				<string>8</string>
+				<string>9</string>
+			</FieldOptions>
+			<Hint>Credits for the plus coin option. The emulated Live Monitor hands it to every cabinet it serves. Game Default keeps the game's setting.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Live Monitor</CategoryName>
+			<FieldName>Continue Cost</FieldName>
+			<FieldValue>Game Default</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>Game Default</string>
+				<string>1</string>
+				<string>2</string>
+				<string>3</string>
+				<string>4</string>
+				<string>5</string>
+				<string>6</string>
+				<string>7</string>
+				<string>8</string>
+				<string>9</string>
+			</FieldOptions>
+			<Hint>Credits to continue. The emulated Live Monitor hands it to every cabinet it serves. Game Default keeps the game's setting.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>OnlineRelay</FieldName>
+			<FieldValue>Auto</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>Auto</string>
+				<string>Always</string>
+				<string>Off</string>
+			</FieldOptions>
+			<Hint>Sends online matches through TeknoParrot's relay server when this PC's NAT can't reach other players directly (Auto), or always.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>Override Network Adapter</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Let TP try and emulate a &quot;perfect&quot; network adapter with the specified ip address.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>NetworkIp</FieldName>
+			<FieldValue>192.168.1.1</FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>IP of the network adapter you want to use, ethernet, radmin, etc.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>RouterIp</FieldName>
+			<FieldValue>192.168.1.1</FieldValue>
+			<FieldType>Text</FieldType>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>OnlineChat</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Text chat with everyone playing XBoost on the server, and the player list with TeknoParrot's supporter ranks: the chat key (default T) opens the line (Enter sends, Esc cancels), F6-F9 send the quick phrases, Tab shows the players.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>ChatKey</FieldName>
+			<FieldValue>0x54</FieldValue>
+			<FieldType>KeyCapture</FieldType>
+			<Hint>The key that opens the chat line (default T).</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>QuickChat1</FieldName>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>F6 quick phrase</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>QuickChat2</FieldName>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>F7 quick phrase</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>QuickChat3</FieldName>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>F8 quick phrase</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>QuickChat4</FieldName>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>F9 quick phrase</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>PlayerName</FieldName>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>Your name in the chat until the server knows your pilot name.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Voice</CategoryName>
+			<FieldName>VoiceChat</FieldName>
+			<FieldValue>push-to-talk</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>push-to-talk</string>
+				<string>open mic</string>
+				<string>listen</string>
+				<string>off</string>
+			</FieldOptions>
+			<Hint>Voice chat with everyone playing XBoost on the server: it goes through the server, and nothing is recorded. push-to-talk = talk while the key is held, open mic = talk whenever you speak, listen = speakers only. F3 turns it on/off in the game.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Voice</CategoryName>
+			<FieldName>VoicePttKey</FieldName>
+			<FieldValue>0x56</FieldValue>
+			<FieldType>KeyCapture</FieldType>
+			<Hint>The push-to-talk key (default V).</Hint>
+		</FieldInformation>
+	</ConfigValues>
+	<JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Test</ButtonName>
+			<InputMapping>Test</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Service</ButtonName>
+			<InputMapping>Service1</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Coin</ButtonName>
+			<InputMapping>Coin1</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Start</ButtonName>
+			<InputMapping>P1ButtonStart</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Up</ButtonName>
+			<InputMapping>P1ButtonUp</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Down</ButtonName>
+			<InputMapping>P1ButtonDown</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Left</ButtonName>
+			<InputMapping>P1ButtonLeft</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Right</ButtonName>
+			<InputMapping>P1ButtonRight</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Button 1</ButtonName>
+			<InputMapping>P1Button1</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Button 2</ButtonName>
+			<InputMapping>P1Button2</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Button 3</ButtonName>
+			<InputMapping>P1Button3</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Button 4</ButtonName>
+			<InputMapping>P1Button4</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Insert Card</ButtonName>
+			<InputMapping>ExtensionOne13</InputMapping>
+		</JoystickButtons>
+	</JoystickButtons>
+</GameProfile>

@@ -1,0 +1,8 @@
+{
+  "game_name": "Freeze (Atari) (prototype, 96/10/07)",
+  "game_genre": "Puzzle",
+  "icon_name": "",
+  "platform": "Atari CoJag",
+  "release_year": "1996",
+  "general_issues": "User-supplied MAME ROM set required. Select freezeat.zip (a merged set, or a split set with freezeat3.zip in the same folder) as the game file. This game has no CHD."
+}

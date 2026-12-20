@@ -1,0 +1,8 @@
+{
+  "game_name": "Winter Heat",
+  "game_genre": "Arcade",
+  "icon_name": "",
+  "platform": "Sega ST-V (Titan)",
+  "release_year": "1997",
+  "general_issues": "Select winterht.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+}

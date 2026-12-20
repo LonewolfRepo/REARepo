@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameProfile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<GamePath></GamePath>
+	<TestMenuParameter></TestMenuParameter>
+	<TestMenuIsExecutable>false</TestMenuIsExecutable>
+	<ExtraParameters></ExtraParameters>
+	<TestMenuExtraParameters></TestMenuExtraParameters>
+	<GameProfileRevision>15</GameProfileRevision>
+	<Is64Bit>true</Is64Bit>
+	<HasSeparateTestMode>false</HasSeparateTestMode>
+	<EmulationProfile>JojoLastSurvivor</EmulationProfile>
+	<EmulatorType>TeknoParrot</EmulatorType>
+	<ExecutableName>AJB-Win64-Shipping.exe</ExecutableName>
+	<OnlineIdFieldName>OnlineID</OnlineIdFieldName>
+	<OnlineIdType>Jojo</OnlineIdType>
+	<OnlineProfileURL>https://teknoparrot.com/OnlineProfile/Jojo</OnlineProfileURL>
+	<DevOnly>false</DevOnly>
+	<ConfigValues>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Input API</FieldName>
+			<FieldValue>DirectInput</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>DirectInput</string>
+				<string>XInput</string>
+			</FieldOptions>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Windowed</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Enable Debug Skin Select</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player Name</FieldName>
+			<FieldValue>JOJO Player</FieldValue>
+			<FieldType>Text</FieldType>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>CustomResolution</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>CustomWidth</FieldName>
+			<FieldValue>1280</FieldValue>
+			<FieldType>Text</FieldType>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>CustomHeight</FieldName>
+			<FieldValue>720</FieldValue>
+			<FieldType>Text</FieldType>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>Online</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Play on TeknoParrot's JoJo Last Survivor server, which takes players signed in with their JoJo Last Survivor Online ID (log in on the Account page and TeknoParrotUI fills it in): card login with saved level and tickets, in-store battles with other players, national matching. Off = the offline mode (Tutorial and Training only).</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>Arcade</FieldName>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>The arcade this cabinet plays at. Friends who enter the same name share one arcade: in-store battles and pair rooms. Empty = an arcade of its own. Up to 20 characters: letters, digits, spaces and . - _ (case does not matter).</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>Card ID</FieldName>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>Your card (your saved player on the server), 16 hex digits. Empty = your account's card (the same player on every PC that uses your JoJo Last Survivor Online ID). Fill it in to play as another player. Touch the card with F5 or the Insert Card button when the game asks for it.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>OnlineID</FieldName>
+			<VisibleWhen>Show settings</VisibleWhen>
+			<VisibleWhenValue>Debug</VisibleWhenValue>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>Hidden: managed on the Account page (JoJo Last Survivor Online). Your JoJo Last Survivor Online PCB ID, filled in by TeknoParrotUI from your teknoparrot.com account; not the Initial D, Senjou no Kizuna or Mario Kart one. Without it the game runs in the offline mode only.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>OnlineSecret</FieldName>
+			<VisibleWhen>Show settings</VisibleWhen>
+			<VisibleWhenValue>Debug</VisibleWhenValue>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>Hidden: managed on the Account page (JoJo Last Survivor Online). The secret that belongs to OnlineID (43 characters). Keep it private: it lets anyone play as you.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>OnlineChat</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Text chat with the players of your in-store room or your match, and the player list with TeknoParrot's supporter ranks: the chat key (default T) opens the line (Enter sends, Esc cancels), F6-F9 send the quick phrases, Tab shows the players.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>ChatKey</FieldName>
+			<FieldValue>0x54</FieldValue>
+			<FieldType>KeyCapture</FieldType>
+			<Hint>The key that opens the chat line (default T). Not F5: F5 touches the card.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>QuickChat1</FieldName>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>F6 quick phrase (empty = Good luck!)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>QuickChat2</FieldName>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>F7 quick phrase (empty = Good game!)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>QuickChat3</FieldName>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>F8 quick phrase (empty = Nice one!)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Network</CategoryName>
+			<FieldName>QuickChat4</FieldName>
+			<FieldValue></FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>F9 quick phrase (empty = One more?)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Voice</CategoryName>
+			<FieldName>VoiceChat</FieldName>
+			<FieldValue>off</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>push-to-talk</string>
+				<string>open mic</string>
+				<string>listen</string>
+				<string>off</string>
+			</FieldOptions>
+			<Hint>Voice chat with the players of your in-store room, or with your partner in a pair match (nobody in a solo match): it goes through the server, and nothing is recorded. push-to-talk = talk while the key is held, open mic = talk whenever you speak, listen = speakers only. F3 turns it on/off in the game. The microphone is only open while it can be used, and never while the game is in the background.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Voice</CategoryName>
+			<FieldName>VoicePttKey</FieldName>
+			<FieldValue>0x56</FieldValue>
+			<FieldType>KeyCapture</FieldType>
+			<Hint>The push-to-talk key (default V).</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Player</CategoryName>
+			<FieldName>Camera Sensitivity</FieldName>
+			<FieldValue>3</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>1</string>
+				<string>2</string>
+				<string>3</string>
+				<string>4</string>
+				<string>5</string>
+			</FieldOptions>
+			<Hint>Online only. The game has no options screen (these were set on the player site): TeknoParrot sends them to the server for your card.</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Player</CategoryName>
+			<FieldName>Camera Reverse Y</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Player</CategoryName>
+			<FieldName>Camera Reverse X</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Player</CategoryName>
+			<FieldName>Key Config</FieldName>
+			<FieldValue>Type A</FieldValue>
+			<FieldType>DropdownIndex</FieldType>
+			<FieldOptions>
+				<string>Type A</string>
+				<string>Type B</string>
+				<string>Type C</string>
+			</FieldOptions>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Player</CategoryName>
+			<FieldName>Auto Dash</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+		</FieldInformation>
+	</ConfigValues>
+	<JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Test</ButtonName>
+			<InputMapping>Test</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Service</ButtonName>
+			<InputMapping>Service1</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Coin</ButtonName>
+			<InputMapping>Coin1</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Left Analog X</ButtonName>
+			<InputMapping>Analog0</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Left Analog Y</ButtonName>
+			<InputMapping>Analog2</InputMapping>
+			<AnalogType>AnalogJoystickY</AnalogType>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Right Analog X</ButtonName>
+			<InputMapping>Analog4</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Right Analog Y</ButtonName>
+			<InputMapping>Analog6</InputMapping>
+			<AnalogType>AnalogJoystickY</AnalogType>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>R1</ButtonName>
+			<InputMapping>P1Button1</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>R2</ButtonName>
+			<InputMapping>P1Button2</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>R3</ButtonName>
+			<InputMapping>P1Button3</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>L1</ButtonName>
+			<InputMapping>P1Button4</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>L2</ButtonName>
+			<InputMapping>P1Button5</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>L3</ButtonName>
+			<InputMapping>P1Button6</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>A</ButtonName>
+			<InputMapping>ExtensionOne1</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>B</ButtonName>
+			<InputMapping>ExtensionOne2</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>X</ButtonName>
+			<InputMapping>ExtensionOne3</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Y</ButtonName>
+			<InputMapping>ExtensionOne4</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Test Menu Up</ButtonName>
+			<InputMapping>P1ButtonUp</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Test Menu Down</ButtonName>
+			<InputMapping>P1ButtonDown</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Enter Switch</ButtonName>
+			<InputMapping>P1ButtonRight</InputMapping>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Insert Card</ButtonName>
+			<InputMapping>ExtensionOne13</InputMapping>
+		</JoystickButtons>
+	</JoystickButtons>
+</GameProfile>

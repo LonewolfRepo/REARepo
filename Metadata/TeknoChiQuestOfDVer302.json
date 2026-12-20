@@ -1,0 +1,14 @@
+{
+  "game_name": "Quest of D Oukoku no Syugosya Ver. 3.02",
+  "game_genre": "Action",
+  "icon_name": "QOD302.png",
+  "platform": "SEGA Chihiro",
+  "release_year": "2007",
+  "nvidia": "NO_INFO",
+  "nvidia_issues": null,
+  "amd": "OK",
+  "amd_issues": null,
+  "intel": "NO_INFO",
+  "intel_issues": null,
+  "general_issues": "Card In/Out inserts or takes the card; online play needs your TeknoParrot sign-in (Account page)."
+}

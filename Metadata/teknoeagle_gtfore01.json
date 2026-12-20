@@ -1,0 +1,14 @@
+{
+  "game_name": "Golden Tee Fore!",
+  "game_genre": "Sports",
+  "icon_name": "teknoeagle_gtfore01.png",
+  "platform": "Incredible Technologies Eagle",
+  "release_year": "2000",
+  "nvidia": "OK",
+  "nvidia_issues": null,
+  "amd": "OK",
+  "amd_issues": null,
+  "intel": "OK",
+  "intel_issues": null,
+  "general_issues": "User-supplied CHD (golf_fore_v1.00.25.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+}

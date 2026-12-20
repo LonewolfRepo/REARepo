@@ -1,0 +1,109 @@
+The following standalone device and video implementations adapt individually
+BSD-3-Clause MAME components. The named upstream headers do not state copyright
+years, so no year has been invented here:
+
+- PC080SN, TC0100SCN, TC0110PCR, TC0150ROD, TC0360PRI, TC0480SCP, TC0620SCC,
+  TC0040IOC, TC0220IOC, and TC0510NIO device behavior: Copyright Nicola
+  Salmoria. The retained adaptation notices are in
+  `src/devices/pc080sn.cpp`, `src/devices/tc0100scn.cpp`,
+  `src/devices/tc0110pcr.cpp`, `src/devices/tc0150rod.cpp`,
+  `src/devices/tc0360pri.cpp`, `src/devices/tc0480scp.cpp`,
+  `src/devices/tc0620scc.cpp`, and
+  `src/devices/taito_io.cpp`.
+- TC0140SYT and PC060HA communication behavior: Copyright Philip Bennett. The
+  retained adaptation notice is in `src/devices/tc0140syt.cpp`.
+- Warrior Blade/Darius II dual-screen sprite and composition behavior:
+  Copyright David Graves. The retained adaptation notices are in
+  `src/video/sprite_decode.cpp`, `src/video/multiscreen_software_video.cpp`, and
+  `src/machine/dual_screen_board.cpp`.
+- Ninja Warriors/Darius II triple-screen board, sprite, input, audio-routing,
+  and composition behavior from the separately BSD-3-Clause `ninjaw.cpp`:
+  Copyright David Graves. The retained adaptation notices are in
+  `src/machine/ninjaw_board.cpp`, `src/video/sprite_decode.cpp`,
+  `src/video/multiscreen_software_video.cpp`,
+  `src/machine/multiscreen_input.cpp`, and
+  `src/audio/multiscreen_audio.cpp`.
+- Taito Z board, input, road/tile, sprite, and composition behavior: Copyright
+  David Graves. The retained adaptation notices are in
+  `src/machine/taitoz_input.cpp` and `src/video/taitoz_software_video.cpp`.
+- Top Speed board, input, sprite, and composition behavior: Copyright David
+  Graves. The retained
+  adaptation notices are in `src/machine/topspeed_board.cpp` and
+  `src/machine/topspeed_input.cpp`, and
+  `src/video/topspeed_software_video.cpp`.
+- Operation Thunderbolt board, input, sprite, composition, and audio-routing
+  behavior: Copyright David Graves. The retained adaptation notices are in
+  `src/machine/othunder_board.cpp`, `src/machine/othunder_input.cpp`, and
+  `src/video/othunder_software_video.cpp`; connected scheduling and mixing are
+  in `src/machine/othunder_machine.cpp` and `src/audio/othunder_audio.cpp`.
+- Gunbuster board, input, mapped-sprite composition, and output behavior:
+  Copyright Bryan McPhail and David Graves. The retained adaptation notices
+  are in `src/machine/gunbustr_board.cpp`,
+  `src/machine/gunbustr_input.cpp`, and
+  `src/video/gunbustr_software_video.cpp`.
+- Gunbuster link protocol behavior: Copyright Vas Crabb. The retained
+  adaptation notice is in `src/machine/gunbustr_link.cpp`.
+- ES5505 synthesis behavior: Copyright Aaron Giles. The retained adaptation
+  notice is in `src/devices/es5505.cpp`.
+- ES5510 host-programming, register-store, DRAM-transfer, instruction-
+  execution, arithmetic-pipeline, and serial effects-I/O behavior:
+  Copyright Christian Brunschen. The retained adaptation notice is in
+  `src/devices/es5510.cpp`. The Taito-Ensoniq sample pump and bounded program-
+  overrun failure path are integrated in `src/machine/taito_en_sound.cpp`.
+- Taito Ensoniq sound-board integration: Copyright Bryan McPhail, Aaron Giles,
+  R. Belmont, and Philip Bennett. The retained adaptation notice is in
+  `src/machine/taito_en_sound.cpp`.
+- MB8421 dual-port RAM behavior: Copyright hap and AJR. The retained adaptation
+  notice is in `src/devices/mb8421.cpp`.
+- MB87078 volume-control behavior: Copyright Fabio Priuli, Philip Bennett, and
+  hap. The retained adaptation notice is in `src/devices/mb87078.cpp`.
+- MC68681 DUART behavior: Copyright Mariusz Wojcieszek, R. Belmont, and Joseph
+  Zatarski. The retained adaptation notice is in `src/devices/mc68681.cpp`.
+- Galactic Storm board, input, mapped-sprite, TC0610 transform, and composition
+  behavior: Copyright Hau. The retained adaptation notices are in
+  `src/machine/galastrm_board.cpp`, `src/machine/galastrm_input.cpp`, and
+  `src/video/galastrm_software_video.cpp`.
+- Super Chase board, input, mapped-sprite, and composition behavior: Copyright
+  Bryan McPhail and David Graves. The retained adaptation notices are in
+  `src/machine/superchs_board.cpp` and `src/machine/superchs_input.cpp`; the
+  shared mapped-sprite renderer is in `src/video/gunbustr_software_video.cpp`.
+- Ground Effects board, input, five-plane mapped-sprite, rear-view mirror, and
+  composition behavior: Copyright Bryan McPhail and David Graves. The retained
+  adaptation notices are in `src/machine/groundfx_board.cpp`,
+  `src/machine/groundfx_input.cpp`, and
+  `src/video/groundfx_software_video.cpp`.
+- Under Fire and Chase Bombers board, input, five-plane mapped-sprite,
+  priority, and composition behavior: Copyright Bryan McPhail and David
+  Graves. The retained adaptation notices are in
+  `src/machine/undrfire_board.cpp`, `src/machine/undrfire_input.cpp`, and the
+  shared later-board path in `src/video/groundfx_software_video.cpp`.
+- MSM5205 ADPCM decoding behavior: Copyright Aaron Giles. The retained
+  adaptation notice is in `src/audio/msm5205.cpp`.
+- ADC0808/ADC0809 conversion behavior: Copyright Dirk Best. The retained
+  adaptation notice is in `src/devices/adc0808.cpp`.
+- Z80 CTC timer/counter behavior: Copyright Wilbert Pol. The retained
+  adaptation notice is in `src/devices/z80_ctc.cpp`.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.

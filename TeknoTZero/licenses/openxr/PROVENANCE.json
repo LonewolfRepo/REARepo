@@ -1,0 +1,15 @@
+{
+  "component": "Khronos OpenXR SDK and Windows x64 loader",
+  "version": "1.1.62",
+  "reference_commit": "93310d3ba87c4b005755590744ec38c560366a76",
+  "reference_path": "third_party/openxr",
+  "files_sha256": {
+    "bin/win64/OpenXR.Loader.nuspec": "75f6f61ba875c0e8c2c2523633a611ec2b320168f444da4bb7752bddd965a9e0",
+    "bin/win64/openxr_loader.dll": "c03b44a09072dc276aabe5b390f642054fac83b38c1c575fcfce56f0efc37ea4",
+    "include/openxr/openxr.h": "ef0e2844acd5eb9d9a36f0905cb902423c83127bf81fec6c9751ee9dca41778a",
+    "include/openxr/openxr_platform.h": "150939f39aaf1159e9f59ab53b5d5863c08d5777efa13820b5cbcd3562eb068d",
+    "include/openxr/openxr_platform_defines.h": "7dc30ad27f1082a71f84f5f5adf10762558fc9fe57fdc7628d796d22be3b0dbe",
+    "licenses/COPYING.adoc": "1b0ff1cfeadae317a54457e4407ea1ae026ab71555caf9a20294c492f2514273",
+    "licenses/LICENSE": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+  }
+}

@@ -1,0 +1,19 @@
+Original source headers at frozen revision 98eecf09f820302ce01a7a6480c3ced8ca3f2caa.
+Complete BSD-3-Clause terms are retained in ../third_party/mame/LICENSE.txt.
+Scope: structural class/device metadata extracted by the offline inventory.
+
+src/devices/machine/alpha_8921.cpp
+// license:BSD-3-Clause
+// copyright-holders:cam900
+
+src/devices/machine/alpha_8921.h
+// license:BSD-3-Clause
+// copyright-holders:cam900
+
+src/devices/machine/nvram.cpp
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles
+
+src/devices/machine/nvram.h
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles

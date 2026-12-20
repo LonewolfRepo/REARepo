@@ -1,0 +1,61 @@
+{
+  "version": "0.1.0.38",
+  "update_version": "0.1.0.38",
+  "source_revision": "67b6e80b3292edf7a85d89ea4fdb2fd3b52c4190",
+  "configuration": "Release",
+  "protected": true,
+  "files": {
+    "licenses/ENet-LICENSE.txt": {
+      "bytes": 1067,
+      "sha256": "3c326d1182a09bdd48101b7eab2bf2312c76286e756b46cd24844359d7dfecf3"
+    },
+    "licenses/LZ4-LICENSE.txt": {
+      "bytes": 1336,
+      "sha256": "e1450c7fad9e5735effa8f3743e40e0f156e1f14dbb9c22730694efbba833031"
+    },
+    "licenses/openxr/COPYING.adoc": {
+      "bytes": 5598,
+      "sha256": "1b0ff1cfeadae317a54457e4407ea1ae026ab71555caf9a20294c492f2514273"
+    },
+    "licenses/openxr/LICENSE": {
+      "bytes": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    "licenses/openxr/OpenXR.Loader.nuspec": {
+      "bytes": 733,
+      "sha256": "75f6f61ba875c0e8c2c2523633a611ec2b320168f444da4bb7752bddd965a9e0"
+    },
+    "licenses/SDL3/HIDAPI-BSD.txt": {
+      "bytes": 1534,
+      "sha256": "30eb1bef29b46f8ba7ab8b416035dbd93cb034a45481dd97815b944284582cd2"
+    },
+    "licenses/SDL3/LICENSE.txt": {
+      "bytes": 884,
+      "sha256": "1c040b8271b37e5076359f8fd54240e371114112924d2df81ef87c7d6a1dfdfd"
+    },
+    "licenses/Speex-Resampler-LICENSE.txt": {
+      "bytes": 3276,
+      "sha256": "4f17e0a66b0c1d276f892ffb36023dbea3808c6b167ae2ad00b34377291db0c0"
+    },
+    "licenses/Vulkan-Headers-LICENSE.txt": {
+      "bytes": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    "NOTICE.md": {
+      "bytes": 14374,
+      "sha256": "393534898f8431fcb2fb9b12850ec08c038b794a110c19ad21b863034419c979"
+    },
+    "openxr_loader.dll": {
+      "bytes": 2669568,
+      "sha256": "c03b44a09072dc276aabe5b390f642054fac83b38c1c575fcfce56f0efc37ea4"
+    },
+    "SDL3.dll": {
+      "bytes": 2694144,
+      "sha256": "d94bb871a175acdf808091db1fd9189c32b65da37203980672b9ee6d20b8bc3d"
+    },
+    "TeknoNaomi.exe": {
+      "bytes": 14053032,
+      "sha256": "c2812370eb86862c8fd54ebab67230e16a95d012cf59f747e0ab227a077d135a"
+    }
+  }
+}

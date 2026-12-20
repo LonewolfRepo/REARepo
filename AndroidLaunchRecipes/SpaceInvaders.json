@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "recipeId": "SpaceInvaders.winlator.x86.v1",
+  "profileName": "SpaceInvaders",
+  "validated": true,
+  "containerTemplate": "teknoparrot-x86-v1",
+  "containerId": 1,
+  "guestArchitecture": "x86",
+  "runtimeRoot": "E:\\TeknoParrotRuntime",
+  "loaderExecutable": "OpenParrotWin32\\OpenParrotLoader.exe",
+  "workingDirectory": ".",
+  "libraryDirectory": "OpenParrotWin32",
+  "inputProtocol": "fast-io",
+  "controlsProfileId": 9005,
+  "frameRateLimit": 60,
+  "compatibilityPreset": "taito-legacy-scard",
+  "performanceModeDefault": true,
+  "arguments": [
+    ".\\OpenParrotWin32\\OpenParrot",
+    "{GameExecutable}"
+  ],
+  "import": {
+    "folderNameHints": [
+      "Space Invaders (1.05)",
+      "Space Invaders NESiCA",
+      "Space Invaders (1.05) (2012-02-09) (Reshade+Bezel) (Japan) [Taito NESiCAxLive] [TP]"
+    ],
+    "executableCandidates": [
+      "game.exe"
+    ]
+  }
+}

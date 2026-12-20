@@ -1,0 +1,42 @@
+src/mame/snk/neogeo.cpp
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail,Ernesto Corvi,Andrew Prime,Zsolt Vasvari
+// thanks-to:Fuzz
+
+src/devices/sound/ymopn.cpp
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles
+
+src/emu/addrmap.cpp
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles
+
+src/emu/emumem_aspace.cpp
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles,Olivier Galibert
+
+src/emu/emumem_heun.cpp
+// license:BSD-3-Clause
+// copyright-holders:Olivier Galibert
+
+src/devices/bus/neogeo/slot.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+neogeo.cpp
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail,Ernesto Corvi,Andrew Prime,Zsolt Vasvari
+// thanks-to:Fuzz
+
+neogeo.h
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail,Ernesto Corvi,Andrew Prime,Zsolt Vasvari
+// thanks-to:Fuzz
+
+rom.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+rom.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli

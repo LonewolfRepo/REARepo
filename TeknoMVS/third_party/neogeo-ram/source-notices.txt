@@ -1,0 +1,35 @@
+src/devices/bus/neogeo/rom.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/rom.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/cmc.cpp
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/bus/neogeo/cmc.h
+// license:BSD-3-Clause
+// copyright-holders:S. Smith,David Haywood,Fabio Priuli
+
+src/devices/machine/nvram.cpp
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles
+
+src/devices/machine/nvram.h
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles
+
+src/mame/snk/neogeo.cpp
+// license:BSD-3-Clause
+// copyright-holders:Bryan McPhail,Ernesto Corvi,Andrew Prime,Zsolt Vasvari
+
+src/emu/ioport.cpp
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles
+
+src/emu/ioport.h
+// license:BSD-3-Clause
+// copyright-holders:Aaron Giles

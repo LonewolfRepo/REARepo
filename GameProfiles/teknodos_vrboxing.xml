@@ -1,0 +1,284 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameProfile>
+  <GamePath />
+  <GameNameInternal>Virtuality Boxing</GameNameInternal>
+  <EmulationProfile>TeknoDOS</EmulationProfile>
+  <GameProfileRevision>4</GameProfileRevision>
+  <EmulatorType>TeknoDOS</EmulatorType>
+  <Is64Bit>true</Is64Bit>
+  <ExecutableName>BOX.EXE</ExecutableName>
+  <HasTwoExecutables>false</HasTwoExecutables>
+  <HasSeparateTestMode>false</HasSeparateTestMode>
+  <Patreon>true</Patreon>
+  <DevOnly>false</DevOnly>
+  <HasTpoSupport>true</HasTpoSupport>
+  <GunGame>false</GunGame>
+  <ConfigValues>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Input API</FieldName>
+      <FieldValue>XInput</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>XInput</string>
+        <string>DirectInput</string>
+        <string>RawInput</string>
+      </FieldOptions>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Two Pods</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>The SU2000's two-player cabinet on this PC: both pods' pictures side by side, the second pod on the Pod 2 bindings. Not used online.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>VR Display</FieldName>
+      <FieldValue>Desktop</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Desktop</string>
+        <string>OpenXR</string>
+      </FieldOptions>
+      <Hint>OpenXR uses headset tracking. Menu or left stick click opens the headset settings.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Use VR Controls</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Use the tracked right hand and controller buttons in the game. Turn off to play with TPUI inputs while retaining head tracking.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>General</CategoryName>
+      <FieldName>Mute Audio</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Network</CategoryName>
+      <FieldName>Enable LAN</FieldName>
+      <FieldValue>0</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Link this cabinet with other TeknoDOS instances on this PC or the local network. Not used online: a TPOnline room links the cabinets itself.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Network</CategoryName>
+      <FieldName>Unit ID</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>1</string>
+        <string>2</string>
+        <string>3</string>
+        <string>4</string>
+      </FieldOptions>
+      <Hint>The link number of this cabinet: each linked cabinet needs its own. Used with Enable LAN.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>HideCursor</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Hide the Windows pointer over the game window.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>DisplayMode</FieldName>
+      <FieldValue>Fullscreen</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>Windowed</string>
+        <string>Fullscreen</string>
+      </FieldOptions>
+      <Hint>Fullscreen is a borderless window over the whole monitor (F11 or Alt+Enter toggles while running).</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Presentation Filter</FieldName>
+      <FieldValue>linear</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>nearest</string>
+        <string>linear</string>
+      </FieldOptions>
+      <Hint>How the picture is scaled to the window: nearest shows exact pixels, linear smooths them.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>Upscale Filter</FieldName>
+      <FieldValue>off</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>off</string>
+        <string>sharp</string>
+        <string>edge</string>
+        <string>fsr</string>
+      </FieldOptions>
+      <Hint>Filters the picture on its own pixels up to the window: sharp keeps crisp square pixels, edge is smooth with sharp lettering and outlines, fsr is AMD FSR 1. Off shows it as the cabinet did. Not with the CRT Shader.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>CRT Shader</FieldName>
+      <FieldValue>None</FieldValue>
+      <FieldType>Dropdown</FieldType>
+      <FieldOptions>
+        <string>None</string>
+        <string>Scanlines and Mask</string>
+      </FieldOptions>
+      <Hint>Scanlines and Mask: the CRT-Lottes shader, with scanlines on the native lines, a shadow mask and a slight curvature.</Hint>
+    </FieldInformation>
+    <FieldInformation>
+      <CategoryName>Video</CategoryName>
+      <FieldName>VSync</FieldName>
+      <FieldValue>1</FieldValue>
+      <FieldType>Bool</FieldType>
+      <Hint>Synchronize presentation to the display refresh. Off allows tearing for lower latency. Does not change emulated timing.</Hint>
+    </FieldInformation>
+  </ConfigValues>
+  <JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Coin</ButtonName>
+      <InputMapping>Coin1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Start</ButtonName>
+      <InputMapping>P1ButtonStart</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Head X</ButtonName>
+      <InputMapping>Analog0</InputMapping>
+      <AnalogType>AnalogJoystick</AnalogType>
+      <Hint>Leans the body.</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Head Y</ButtonName>
+      <InputMapping>Analog2</InputMapping>
+      <AnalogType>AnalogJoystickReverse</AnalogType>
+      <Hint>Leans the body.</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Trigger</ButtonName>
+      <InputMapping>P1Button1</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Button 2</ButtonName>
+      <InputMapping>P1Button2</InputMapping>
+      <Hint>The hand grip's other button.</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Punch</ButtonName>
+      <InputMapping>P1Button3</InputMapping>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Glove X</ButtonName>
+      <InputMapping>Analog8</InputMapping>
+      <AnalogType>AnalogJoystick</AnalogType>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Glove Y</ButtonName>
+      <InputMapping>Analog10</InputMapping>
+      <AnalogType>AnalogJoystickReverse</AnalogType>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Link Up</ButtonName>
+      <InputMapping>P1Button4</InputMapping>
+      <Hint>Two Pods, a credit in each pod: one game for both pods.</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Pod 2 Coin</ButtonName>
+      <InputMapping>Coin2</InputMapping>
+      <Hint>The second pod (Two Pods).</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Pod 2 Start</ButtonName>
+      <InputMapping>P2ButtonStart</InputMapping>
+      <Hint>The second pod (Two Pods).</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Pod 2 Head X</ButtonName>
+      <InputMapping>Analog4</InputMapping>
+      <AnalogType>AnalogJoystick</AnalogType>
+      <Hint>The second pod (Two Pods).</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Pod 2 Head Y</ButtonName>
+      <InputMapping>Analog6</InputMapping>
+      <AnalogType>AnalogJoystickReverse</AnalogType>
+      <Hint>The second pod (Two Pods).</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Pod 2 Trigger</ButtonName>
+      <InputMapping>P2Button1</InputMapping>
+      <Hint>The second pod (Two Pods).</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Pod 2 Button 2</ButtonName>
+      <InputMapping>P2Button2</InputMapping>
+      <Hint>The second pod (Two Pods).</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Pod 2 Punch</ButtonName>
+      <InputMapping>P2Button3</InputMapping>
+      <Hint>The second pod (Two Pods).</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Pod 2 Glove X</ButtonName>
+      <InputMapping>Analog12</InputMapping>
+      <AnalogType>AnalogJoystick</AnalogType>
+      <Hint>The second pod (Two Pods).</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Pod 2 Glove Y</ButtonName>
+      <InputMapping>Analog14</InputMapping>
+      <AnalogType>AnalogJoystickReverse</AnalogType>
+      <Hint>The second pod (Two Pods).</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Pod 2 Link Up</ButtonName>
+      <InputMapping>P2Button4</InputMapping>
+      <Hint>The second pod (Two Pods).</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Master Volume Up</ButtonName>
+      <InputMapping>TPSystem1</InputMapping>
+      <Hint>Emulator hotkey</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Master Volume Down</ButtonName>
+      <InputMapping>TPSystem2</InputMapping>
+      <Hint>Emulator hotkey</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu</ButtonName>
+      <InputMapping>TPSystem3</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Up</ButtonName>
+      <InputMapping>TPSystem4</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Down</ButtonName>
+      <InputMapping>TPSystem5</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Left</ButtonName>
+      <InputMapping>TPSystem6</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Right</ButtonName>
+      <InputMapping>TPSystem7</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+    <JoystickButtons>
+      <ButtonName>Menu Select</ButtonName>
+      <InputMapping>TPSystem8</InputMapping>
+      <Hint>Emulator menu</Hint>
+    </JoystickButtons>
+  </JoystickButtons>
+</GameProfile>

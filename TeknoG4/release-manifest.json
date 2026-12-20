@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0.7",
+  "protected": true,
+  "source_revision": "80603f2bc262ee551f6e14278d0192b61c4cf200",
+  "files": {
+    "NOTICE.md": {
+      "bytes": 24672,
+      "sha256": "90bd634b717675dfe26489805d143c905dbda80c128a307f1cf97cf8c83c4c51"
+    },
+    "openxr_loader.dll": {
+      "bytes": 2669568,
+      "sha256": "c03b44a09072dc276aabe5b390f642054fac83b38c1c575fcfce56f0efc37ea4"
+    },
+    "SDL3.dll": {
+      "bytes": 2694144,
+      "sha256": "f8b7faade809ad292eb3ad53de698b557880854944bf0bf8cfb2d5de517d2fa9"
+    },
+    "TeknoG4.exe": {
+      "bytes": 13334184,
+      "sha256": "dc6a787ad87447908c176ca580973e1fcd55e80203a309f2ac817617070c0a40"
+    }
+  }
+}

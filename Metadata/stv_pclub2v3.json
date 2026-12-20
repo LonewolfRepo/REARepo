@@ -1,0 +1,8 @@
+{
+  "game_name": "Print Club 2 Vol. 3 (U 990310 V1.000)",
+  "game_genre": "Arcade",
+  "icon_name": "",
+  "platform": "Sega ST-V (Titan)",
+  "release_year": "1999",
+  "general_issues": "Select pclub2v3.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. If ROM files are missing, also add pclub2.zip to the same folder. The camera and printer are not emulated."
+}

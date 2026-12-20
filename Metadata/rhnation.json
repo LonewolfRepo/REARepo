@@ -1,0 +1,14 @@
+{
+    "game_name": "Rhythm Nation",
+    "game_genre": "Rhythm",
+    "icon_name": "rhnation.png",
+    "platform": "ICE / Play Mechanix VP50",
+    "release_year": "2003",
+    "nvidia": "OK",
+    "nvidia_issues": null,
+    "amd": "OK",
+    "amd_issues": null,
+    "intel": "OK",
+    "intel_issues": null,
+    "general_issues": "User-supplied MAME ROM (rhnation.zip) and CHD (rhn010104.chd) required."
+}

@@ -1,0 +1,8 @@
+{
+  "game_name": "Vicious Circle",
+  "game_genre": "Fighting",
+  "icon_name": "",
+  "platform": "Atari CoJag",
+  "release_year": "1996",
+  "general_issues": "User-supplied MAME ROM set and CHD required. Select vcircle.zip as the game file and vcircle.chd as the Game CHD."
+}
